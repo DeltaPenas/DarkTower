@@ -14,6 +14,7 @@ public class TurnManager : MonoBehaviour
     public List<Unidade> unidadesPlayer = new();
     public List<Unidade> unidadesInimigos = new();
     public Unidade unidadeAtual {get; private set;}
+    public EstadoDoCombate estadoAtual;
 
     public void Awake()
     {
@@ -22,8 +23,14 @@ public class TurnManager : MonoBehaviour
         unitManager = FindAnyObjectByType<UnitManager>();
         initiativeManager = FindAnyObjectByType<InitiativeManager>();
         Debug.Log(unitManager);
+        SetEstado(EstadoDoCombate.Runnig);
 
 
+    }
+
+    public void SetEstado(EstadoDoCombate newEstado)
+    {
+        estadoAtual = newEstado;
     }
 
     public void CarregarUiDeUnidades()
@@ -165,34 +172,18 @@ public class TurnManager : MonoBehaviour
         if (!existePlayerVivo)
         {
             Debug.Log("Derrota!");
-            ChamarResultado();
+            ActionMenu.Instance.ConfigurarTelaDeResultado(Team.Inimigos);
+            SetEstado(EstadoDoCombate.Finished);
         }
         else if (!existeInimigoVivo)
         {
             Debug.Log("Vitoria!");
-            ChamarResultado();
+            ActionMenu.Instance.ConfigurarTelaDeResultado(Team.Player);
+            SetEstado(EstadoDoCombate.Finished);
+
         }
     }
-    private void ChamarResultado() {
-
-    }
-    private Team ValidarResultado()
-    {
-        bool existePlayerVivo = unidadesPlayer.Exists(u => !u.EstaMorta);
-        bool existeInimigoVivo = unidadesInimigos.Exists(u => !u.EstaMorta);
-
-        if (!existePlayerVivo)
-        {
-            return Team.Inimigos;
-        }
-        else if (!existeInimigoVivo)
-        {
-            return Team.Player;
-        }
-
-        return Team.Neutro;
-
-    }
+  
     
 
 

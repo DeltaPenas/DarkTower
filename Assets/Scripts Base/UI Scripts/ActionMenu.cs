@@ -22,13 +22,15 @@ public class ActionMenu : MonoBehaviour
     [SerializeField] private GameObject UnitFrames;
     [SerializeField] private GameObject ContainerDeIniciativa;
     [SerializeField] private UnitInfoPainelController unitInfoPainelController;
-    
+    [SerializeField] private ResultMenu resultMenu;
+
 
 
     void Awake()
     {
         unitInfoPainelController = FindAnyObjectByType<UnitInfoPainelController>();
         unitManager = FindAnyObjectByType<UnitManager>();
+        resultMenu = FindAnyObjectByType<ResultMenu>();
         Instance = this;
     }
 
@@ -81,6 +83,10 @@ public class ActionMenu : MonoBehaviour
     {
         PainelDeItens.SetActive(false);
         painelDeButõesDeAção.SetActive(true);
+    }
+    public void ConfigurarTelaDeResultado(Team time)
+    {
+        resultMenu.ChamarResultado(time);
     }
 
 
