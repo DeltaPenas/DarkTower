@@ -1,15 +1,11 @@
 using UnityEngine;
+using UnityEngine.SceneManagement;
 
 public class ResultMenu : MonoBehaviour
 {
 
     [SerializeField] GameObject telaVitoria;
     [SerializeField] GameObject telaDerrota;
-
-
-
-
-
 
     public void ChamarResultado(Team time)
     {
@@ -35,6 +31,29 @@ public class ResultMenu : MonoBehaviour
     private void ConfigurarTelaDerrota()
     {
         telaDerrota.SetActive(true);
+    }
+
+    public void SairDaRun()
+    {
+        RunManager.Instance.EncerrarPartida();
+        
+    }
+    public void ContinuarRun()
+    {
+        RunManager.Instance.Dados.qtdPartidas++;
+        RunManager.Instance.Dados.qtdInimigos++;
+
+        SceneManager.LoadScene(SceneManager.GetActiveScene().buildIndex);
+
+
+
+
+
+    }
+    public void ReiniciarRun()
+    {
+        RunManager.Instance.EncerrarPartida();
+        SceneManager.LoadScene(SceneManager.GetActiveScene().buildIndex);
     }
 
 

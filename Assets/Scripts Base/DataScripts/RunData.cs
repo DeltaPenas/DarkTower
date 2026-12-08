@@ -8,8 +8,8 @@ public class RunData
     public int inimigosDerrotados;
     public int qtdInimigos;
     public int qtdPartidas;
-    public List<Unidade> unidades;
-    
+    public List<Unidade> unidadesVivas = new();
+
     public RunData()
     {
         qtdInimigos = 1;

@@ -24,6 +24,7 @@ public class TurnManager : MonoBehaviour
         initiativeManager = FindAnyObjectByType<InitiativeManager>();
         Debug.Log(unitManager);
         SetEstado(EstadoDoCombate.Runnig);
+        
 
 
     }
@@ -64,6 +65,10 @@ public class TurnManager : MonoBehaviour
             StopAllCoroutines();
             FinalizarTurnoDaUnidade();
         }
+        if(unidade.unitData.Team == Team.Inimigos)
+        {
+            RunManager.Instance.Dados.inimigosDerrotados++;
+        }
 
         VerificarFimDeJogo();
     }
@@ -85,6 +90,7 @@ public class TurnManager : MonoBehaviour
             Debug.Log("Não há unidades para iniciar o combate.");
             return;
         }
+       
 
         IniciarTurno(primeira);
         

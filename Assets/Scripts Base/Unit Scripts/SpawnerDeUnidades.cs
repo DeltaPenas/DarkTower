@@ -28,6 +28,8 @@ public class SpawnerDeUnidades : MonoBehaviour
 
         TurnManager.Instance.CarregarUiDeUnidades();
         TurnManager.Instance.IniciarCombate();
+       
+
     }
     private void Spawn(Unidade prefab, Tile tile)
     {
@@ -61,13 +63,18 @@ public class SpawnerDeUnidades : MonoBehaviour
             indice++;
         }
     }
+
+    private Unidade GetInimigoValidoAleatorio()
+    {
+        int index = UnityEngine.Random.Range(0, unidadesInimigas.Count);
+        return unidadesInimigas[index];
+    }
     private void SpawnarInimigos()
     {
-
-        foreach(Unidade inimigo in unidadesInimigas)
+        for(int i = 1; i <= RunManager.Instance.Dados.qtdInimigos; i++)
         {
             Tile tileLivre = GridManager.Instance.GetTileAleatorioLivre();
-            Spawn(inimigo, tileLivre);
+            Spawn(GetInimigoValidoAleatorio(), tileLivre);
         }
     }
 
