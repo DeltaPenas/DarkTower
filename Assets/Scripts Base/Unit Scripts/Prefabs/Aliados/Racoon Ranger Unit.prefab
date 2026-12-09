@@ -124,7 +124,7 @@ Transform:
   m_GameObject: {fileID: 4890022269667886882}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -3.62, y: -5.8, z: 0}
+  m_LocalPosition: {x: 0, y: 3, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -240,7 +240,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::VidaUnidade
   unidade: {fileID: 0}
   vidaMaxima: 0
-  vidaAtual: 0
+  vidaAtual: -0.75
 --- !u!114 &2852574804384732155
 MonoBehaviour:
   m_ObjectHideFlags: 0

@@ -27,6 +27,8 @@ public class TurnManager : MonoBehaviour
         
 
 
+
+
     }
 
     public void SetEstado(EstadoDoCombate newEstado)
@@ -42,16 +44,24 @@ public class TurnManager : MonoBehaviour
 
     public void RegistrarUnidade(Unidade unidade)
     {
+        if (unidade == null) return;
+
         if (unidade.unitData.Team == Team.Player)
         {
-            unidadesPlayer.Add(unidade);
+            if (!unidadesPlayer.Contains(unidade))
+            {
+                unidadesPlayer.Add(unidade);
+            }
         }
         else
         {
-            unidadesInimigos.Add(unidade);
+            if (!unidadesInimigos.Contains(unidade))
+            {
+                unidadesInimigos.Add(unidade);
+            }
         }
 
-
+        unidade.OnMorreu -= UnidadeMorreu;
         unidade.OnMorreu += UnidadeMorreu;
     }
 
@@ -187,23 +197,24 @@ public class TurnManager : MonoBehaviour
         else if (!existeInimigoVivo)
         {
             Debug.Log("Vitoria!");
-            SetEstado(EstadoDoCombate.Finished);
-            ActionMenu.Instance.ConfigurarTelaDeResultado(Team.Player);
 
+            SetEstado(EstadoDoCombate.Finished);
+
+            RunManager.Instance.AtualizarUnidadesVivas();
             
+
+            ActionMenu.Instance.ConfigurarTelaDeResultado(Team.Player);
         }
     }
-  
-    
-
 
     private IEnumerator ExecutarTurnoInimigo(Unidade unidade)
     {
-        if(unidade.EstaMorta || unidade == null)
+        if (unidade == null || unidade.EstaMorta)
         {
             FinalizarTurnoDaUnidade();
+            yield break;
         }
-            
+
 
         EnemyIA ia = unidade.GetComponent<EnemyIA>();
 
@@ -238,10 +249,35 @@ public class TurnManager : MonoBehaviour
     {
         return unidade != null && !unidade.EstaMorta && unidade == unidadeAtual && unidade.unitData.Team == Team.Player;
     }
-        
-        
-       
+   
+
+    private void OnDestroy()
+    {
+        foreach (Unidade unidade in unidadesPlayer)
+        {
+            if (unidade != null)
+            {
+                unidade.OnMorreu -= UnidadeMorreu;
+            }
+        }
+
+        foreach (Unidade unidade in unidadesInimigos)
+        {
+            if (unidade != null)
+            {
+                unidade.OnMorreu -= UnidadeMorreu;
+            }
+        }
+
+        if (Instance == this)
+        {
+            Instance = null;
+        }
     }
+
+
+
+}
 
     
  

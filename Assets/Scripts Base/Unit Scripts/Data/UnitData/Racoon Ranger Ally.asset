@@ -20,7 +20,7 @@ MonoBehaviour:
   Team: 0
   statusBase:
     vida: 5
-    ataque: 0.8
+    ataque: 110.8
     movimento: 4
     agilidade: 5
     mana: 25

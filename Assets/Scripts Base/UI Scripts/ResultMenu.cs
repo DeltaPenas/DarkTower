@@ -40,6 +40,7 @@ public class ResultMenu : MonoBehaviour
     public void SairDaRun()
     {
         RunManager.Instance.EncerrarPartida();
+        SceneManager.LoadScene("Menu");
         
     }
     public void ContinuarRun()

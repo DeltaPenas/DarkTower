@@ -1,4 +1,3 @@
-
 using UnityEngine;
 
 public class RunManager : MonoBehaviour
@@ -19,36 +18,30 @@ public class RunManager : MonoBehaviour
         DontDestroyOnLoad(gameObject);
 
         IniciarPartida();
-        
     }
-
 
     public void AtualizarUnidadesVivas()
     {
-        LimparListaDeUnidades();
+        Dados.unidadesVivas.Clear();
 
-        foreach(Unidade unidade in TurnManager.Instance.unidadesPlayer)
+        foreach (Unidade unidade in TurnManager.Instance.unidadesPlayer)
         {
-            if (!unidade.EstaMorta)
+            if (unidade != null && !unidade.EstaMorta)
             {
-                Dados.unidadesVivas.Add(unidade);
-                Debug.Log("Unidade adicionada a Lista: " + unidade.unitData.nome);
-            }
-            else
-            {
-                Debug.Log($"A unidade {unidade.unitData.nome} está morta ou invalida, na proxima partida, ela não será Spawnada");
+                Dados.unidadesVivas.Add(unidade.unitData);
             }
         }
     }
+
     public void LimparListaDeUnidades()
     {
+        Debug.Log("Limpando Lista De Unidades");
         Dados.unidadesVivas.Clear();
     }
 
     public void IniciarPartida()
     {
         Dados = new RunData();
-        
     }
 
     public void EncerrarPartida()

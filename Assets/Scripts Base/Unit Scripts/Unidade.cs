@@ -208,6 +208,22 @@ public class Unidade : MonoBehaviour
 
         Estado = EstadoUnidade.Disponivel;
     }
+    public void ResetarUnidade()
+    {
+        if (EstaMorta) return;
+
+        PodeAgir = true;
+        PodeMover = true;
+        PodeCurar = true;
+
+        Desbloquear();
+        Deselecionar();
+        LimparCondicoes();
+        LimparModificações();
+
+
+
+    }
 
     public virtual void Morrer()
     {

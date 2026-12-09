@@ -238,7 +238,7 @@ Transform:
   m_GameObject: {fileID: 4348963875395971345}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -2.3, y: -0.561, z: 0}
+  m_LocalPosition: {x: 0, y: 1, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -318,22 +318,27 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlayerUnit
   indicadorSelecao: {fileID: 3090851269416481792}
+  unitManager: {fileID: 0}
   indicadorDeBloqueio: {fileID: 2835858855152653269}
   vidaUnidade: {fileID: 2637651265801653477}
   recursosUnidade: {fileID: 0}
   spritePisca: {fileID: 5905602732760722060}
+  spriteRenderer: {fileID: 0}
   unitData: {fileID: 11400000, guid: eaec0a0b2aa8e0e4281944b703024214, type: 2}
   currentStatus:
     vida: 0
     ataque: 0
     movimento: 0
+    agilidade: 0
     mana: 0
     defesa: 0
   Estado: 0
   Bloqueando: 0
+  EstaMorta: 0
   PodeMover: 1
   PodeAgir: 1
   PodeCurar: 1
+  jaAtacou: 0
   velocidadeMovimento: 4
 --- !u!114 &2637651265801653477
 MonoBehaviour:

@@ -15,7 +15,7 @@ MonoBehaviour:
   nomeDoAtaque: Arrow shot
   "descri\xE7\xE3o": A single shot of arrow
   areaAtaque: 0
-  tipoDoAlvo: 0
+  tipoDoAlvo: 2
   Efeito: 0
   prefabVisual: {fileID: 999197376945957195, guid: 1bba86c61fe3feb4f884d3feb3183f4a, type: 3}
   alcance: 10
