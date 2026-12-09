@@ -34,14 +34,22 @@ public class ActionMenu : MonoBehaviour
         Instance = this;
     }
 
+    public void Update()
+    {
+        if (Input.GetKeyDown(KeyCode.K))
+        {
+            EsconderTudo();
+        }
+    }
+
     public void EsconderTudo()
     {
-    painelDeButõesDeAção.SetActive(false);
-    painelDeButõesDeAtaques.SetActive(false);
-    painelDeCancelarAtaque.SetActive(false);
-    painelDeMovimento.SetActive(false);
-    PainelDeItens.SetActive(false);
-    painelDeInfoDasUnidades.SetActive(false);
+        painelDeButõesDeAção.SetActive(false);
+        painelDeButõesDeAtaques.SetActive(false);
+        painelDeCancelarAtaque.SetActive(false);
+        painelDeMovimento.SetActive(false);
+        PainelDeItens.SetActive(false);
+        painelDeInfoDasUnidades.SetActive(false);
 
     }
 
@@ -55,9 +63,17 @@ public class ActionMenu : MonoBehaviour
     }
     public void MostrarAçõesPrincipais()
     {
-        UnitFrames.SetActive(true);
-        ContainerDeIniciativa.SetActive(true);
-        painelDeButõesDeAção.SetActive(true);
+        if(TurnManager.Instance.estadoAtual != EstadoDoCombate.Finished)
+        {
+            UnitFrames.SetActive(true);
+            ContainerDeIniciativa.SetActive(true);
+            painelDeButõesDeAção.SetActive(true);
+        }
+        
+    }
+    public void EsconderPainelDeAção()
+    {
+        painelDeButõesDeAção.SetActive(false);
     }
 
     public void ChamarMenuDeInfos()
@@ -104,7 +120,11 @@ public class ActionMenu : MonoBehaviour
 
     public void MostrarMenuPrincipal()
     {
-        painelDeButõesDeAção.SetActive(true);
+        if (TurnManager.Instance.estadoAtual != EstadoDoCombate.Finished)
+        {
+            painelDeButõesDeAção.SetActive(true);
+        }
+       
        
         
     }

@@ -69,6 +69,7 @@ public class SpawnerDeUnidades : MonoBehaviour
         int index = UnityEngine.Random.Range(0, unidadesInimigas.Count);
         return unidadesInimigas[index];
     }
+
     private void SpawnarInimigos()
     {
         for(int i = 1; i <= RunManager.Instance.Dados.qtdInimigos; i++)

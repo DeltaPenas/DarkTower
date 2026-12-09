@@ -9,8 +9,8 @@ public class ResultMenu : MonoBehaviour
 
     public void ChamarResultado(Team time)
     {
-        ActionMenu.Instance.EsconderAçõesPrincipais();
-        ActionMenu.Instance.EsconderMenuPrincipal();
+        ActionMenu.Instance.EsconderTudo();
+
 
         if (time == Team.Player)
         {
@@ -20,17 +20,21 @@ public class ResultMenu : MonoBehaviour
         {
             ConfigurarTelaDerrota();
         }
+
+        
     }
 
 
     private void ConfigurarTelaVitoria()
     {
         telaVitoria.SetActive(true);
+        
     }
 
     private void ConfigurarTelaDerrota()
     {
         telaDerrota.SetActive(true);
+        
     }
 
     public void SairDaRun()
@@ -44,10 +48,6 @@ public class ResultMenu : MonoBehaviour
         RunManager.Instance.Dados.qtdInimigos++;
 
         SceneManager.LoadScene(SceneManager.GetActiveScene().buildIndex);
-
-
-
-
 
     }
     public void ReiniciarRun()

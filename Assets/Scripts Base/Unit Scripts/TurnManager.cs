@@ -178,15 +178,19 @@ public class TurnManager : MonoBehaviour
         if (!existePlayerVivo)
         {
             Debug.Log("Derrota!");
-            ActionMenu.Instance.ConfigurarTelaDeResultado(Team.Inimigos);
             SetEstado(EstadoDoCombate.Finished);
+            ActionMenu.Instance.ConfigurarTelaDeResultado(Team.Inimigos);
+
+            
+            
         }
         else if (!existeInimigoVivo)
         {
             Debug.Log("Vitoria!");
-            ActionMenu.Instance.ConfigurarTelaDeResultado(Team.Player);
             SetEstado(EstadoDoCombate.Finished);
+            ActionMenu.Instance.ConfigurarTelaDeResultado(Team.Player);
 
+            
         }
     }
   
