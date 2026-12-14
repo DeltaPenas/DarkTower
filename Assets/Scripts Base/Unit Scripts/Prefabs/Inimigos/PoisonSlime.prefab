@@ -200,7 +200,7 @@ Transform:
   m_GameObject: {fileID: 2178867488166790750}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0.45595527, y: -0.69030213, z: 0}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -308,6 +308,7 @@ MonoBehaviour:
   vidaUnidade: {fileID: 5249161083327106083}
   recursosUnidade: {fileID: 0}
   spritePisca: {fileID: 2096017655352095694}
+  spriteRenderer: {fileID: 0}
   unitData: {fileID: 11400000, guid: f9183ab87ff823645af9301d85d7fe64, type: 2}
   currentStatus:
     vida: 0
@@ -337,8 +338,16 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 145bc79d116b1a144946fb6c9e680f36, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::EnemyIA
-  ataqueBasico: {fileID: 0}
+  attackExecutor: {fileID: 0}
+  attackResolver: {fileID: 0}
   ataqueEmDestque: {fileID: 0}
+  curaEmDestaque: {fileID: 0}
+  buffEmDestaque: {fileID: 0}
+  alvoCuraEmDestaque: {fileID: 0}
+  alvoBuffEmDestaque: {fileID: 0}
+  valorAtaqueEmDestaque: 0
+  valorCuraEmDestaque: 0
+  valorBuffEmDestaque: 0
 --- !u!114 &2829428231926561072
 MonoBehaviour:
   m_ObjectHideFlags: 0

@@ -15,7 +15,7 @@ MonoBehaviour:
   nome: Slime
   icone: {fileID: -601485459377658664, guid: e45b97d9dc641de49b5ec33727a4d9c2, type: 3}
   retrato: {fileID: 0}
-  prefab: {fileID: 0}
+  prefab: {fileID: 2178867488166790750, guid: 887fd71e10864244aacc1608c51615d9, type: 3}
   classe: 2
   Team: 1
   statusBase:

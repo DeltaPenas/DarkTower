@@ -9,6 +9,7 @@ public class GridManager : MonoBehaviour
     [SerializeField] private int largura, altura;
     [SerializeField] private Tile tilePrefab;
     [SerializeField] private Transform camPos;
+    [SerializeField] private Vector2 cellSize = Vector2.one;
     private Tile[,] tiles;
     public static GridManager Instance;
 
@@ -63,6 +64,34 @@ public class GridManager : MonoBehaviour
             }
         }
         camPos.transform.position = new Vector3((float)largura/2 - 0.5f,(float)altura/2 - 1f, -10);
+    }
+    public void GerarGridRef(int altura, int largura, Vector3 origem)
+    {
+        this.altura = altura;
+        this.largura = largura;
+
+        tiles = new Tile[largura, altura];
+
+        for(int x=0; x < largura; x++)
+        {
+            for (int y=0; y < altura; y++)
+            {
+                Vector3 posicao = origem + new Vector3(
+                   x * cellSize.x,
+                   y * cellSize.y,
+                   0
+               );
+
+                Tile newTile = Instantiate(tilePrefab, posicao, Quaternion.identity, transform);
+                newTile.name = $"Tile:{x} & {y}.";
+
+                var ehOffset = (x % 2 == 0 && y % 2 != 0) || (x % 2 != 0 && y % 2 == 0);
+                newTile.Inicializar(ehOffset, new Vector2Int(x,y));
+
+                tiles[x, y] = newTile;
+            }
+        }
+
     }
 
     public Tile GetTilePos(Vector2Int pos)

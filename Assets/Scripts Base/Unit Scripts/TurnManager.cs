@@ -268,7 +268,6 @@ public class TurnManager : MonoBehaviour
                 unidade.OnMorreu -= UnidadeMorreu;
             }
         }
-
         if (Instance == this)
         {
             Instance = null;

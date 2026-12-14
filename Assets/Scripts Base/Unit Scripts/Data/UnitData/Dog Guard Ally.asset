@@ -24,7 +24,7 @@ MonoBehaviour:
     movimento: 3
     agilidade: 2
     mana: 25
-    defesa: 0.5
+    defesa: 0.2
   ataques:
   - {fileID: 11400000, guid: a46458f51d17482458a9f9bb843f06dd, type: 2}
   - {fileID: 11400000, guid: 9e1465986c9fad543b83ec2b89901340, type: 2}
