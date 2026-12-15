@@ -4158,8 +4158,9 @@ GameObject:
   - component: {fileID: 782981032}
   - component: {fileID: 782981033}
   - component: {fileID: 782981034}
+  - component: {fileID: 782981035}
   m_Layer: 0
-  m_Name: CombatManager
+  m_Name: GameManager
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -4324,6 +4325,18 @@ MonoBehaviour:
   largura: 12
   altura: 6
   salaDeTestes: {fileID: 2889556212671007660, guid: de672f91272e24c45be8471b9d49556b, type: 3}
+--- !u!114 &782981035
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 782981025}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6419dacd33c94ad419034fa5cfdfda08, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::BattleEventManager
 --- !u!1 &785441042
 GameObject:
   m_ObjectHideFlags: 0

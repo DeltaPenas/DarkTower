@@ -3,6 +3,8 @@ using System.Collections.Generic;
 using Unity.Android.Gradle.Manifest;
 using UnityEngine;
 using System;
+using Unity.VisualScripting;
+using UnityEditor.PackageManager;
 
 public class Unidade : MonoBehaviour
 {
@@ -319,9 +321,13 @@ public class Unidade : MonoBehaviour
                     break;
             }
         }
-
+    
         if (RunManager.Instance != null)
         {
+            if (RunManager.Instance.Dados == null)
+            {
+                Debug.Log("não encotrou nenhum dado de run");
+            }
             foreach (EventBuff eventBuff in RunManager.Instance.Dados.eventBuffs)
             {
                 if (eventBuff.atributo != UnitStatus.StatsType.agilidade) continue;
@@ -339,6 +345,7 @@ public class Unidade : MonoBehaviour
             }
 
         }
+    
 
         return agilidadeAtual;
     }

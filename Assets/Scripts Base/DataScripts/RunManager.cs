@@ -5,7 +5,7 @@ public class RunManager : MonoBehaviour
     public static RunManager Instance { get; private set; }
 
     public RunData Dados;
-    
+   
 
     private void Awake()
     {
@@ -38,6 +38,7 @@ public class RunManager : MonoBehaviour
     {
         Debug.Log("Limpando Lista De Unidades");
         Dados.unidadesVivas.Clear();
+        
     }
 
     public void IniciarPartida()

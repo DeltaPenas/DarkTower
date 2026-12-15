@@ -9,7 +9,7 @@ public class RunData
     public int qtdInimigos;
     public int qtdPartidas;
     public List<UnitData> unidadesVivas = new();
-    public List<EventBuff> eventBuffs;
+    public List<EventBuff> eventBuffs = new();
     public bool equipeInicializada;
 
     public RunData()
@@ -17,6 +17,6 @@ public class RunData
         qtdInimigos = 1;
         qtdPartidas = 1;
         equipeInicializada = false;
-        eventBuffs.Clear();
+        
     }
 }
