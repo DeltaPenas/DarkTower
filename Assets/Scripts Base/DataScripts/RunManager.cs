@@ -5,6 +5,7 @@ public class RunManager : MonoBehaviour
     public static RunManager Instance { get; private set; }
 
     public RunData Dados;
+    
 
     private void Awake()
     {

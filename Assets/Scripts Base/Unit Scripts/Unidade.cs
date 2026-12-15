@@ -260,10 +260,10 @@ public class Unidade : MonoBehaviour
 
         foreach(StatusModifier modificador in modificadores)
         {
-            // Verifica o tipo do atributo do modificador
+           
             if(modificador.atributo != UnitStatus.StatsType.ataque)continue;
 
-            // Como ele altera flat (um inteiro) ou %
+            
             switch(modificador.tipoModificador)
             {
                 case TipoModificador.flat:
@@ -275,6 +275,27 @@ public class Unidade : MonoBehaviour
                     break;
             }
         }
+
+        if(RunManager.Instance != null)
+        {
+           foreach(EventBuff eventBuff in RunManager.Instance.Dados.eventBuffs)
+            {
+                if (eventBuff.atributo != UnitStatus.StatsType.ataque) continue;
+
+                switch (eventBuff.tipoModificador)
+                {
+                    case TipoModificador.flat:
+                        ataqueAtual += eventBuff.valor;
+                        break;
+
+                    case TipoModificador.porcentagem:
+                        ataqueAtual *= 1 + eventBuff.valor;
+                        break;
+                }
+           }
+
+        }
+
 
     return ataqueAtual;
     }
@@ -298,6 +319,27 @@ public class Unidade : MonoBehaviour
                     break;
             }
         }
+
+        if (RunManager.Instance != null)
+        {
+            foreach (EventBuff eventBuff in RunManager.Instance.Dados.eventBuffs)
+            {
+                if (eventBuff.atributo != UnitStatus.StatsType.agilidade) continue;
+
+                switch (eventBuff.tipoModificador)
+                {
+                    case TipoModificador.flat:
+                        agilidadeAtual += eventBuff.valor;
+                        break;
+
+                    case TipoModificador.porcentagem:
+                        agilidadeAtual *= 1 + eventBuff.valor;
+                        break;
+                }
+            }
+
+        }
+
         return agilidadeAtual;
     }
 
@@ -323,6 +365,27 @@ public class Unidade : MonoBehaviour
             }
         }
 
+        if (RunManager.Instance != null)
+        {
+            foreach (EventBuff eventBuff in RunManager.Instance.Dados.eventBuffs)
+            {
+                if (eventBuff.atributo != UnitStatus.StatsType.defesa) continue;
+
+                switch (eventBuff.tipoModificador)
+                {
+                    case TipoModificador.flat:
+                        defesaAtual += eventBuff.valor;
+                        break;
+
+                    case TipoModificador.porcentagem:
+                        defesaAtual *= 1 + eventBuff.valor;
+                        break;
+                }
+            }
+
+        }
+
+
         return defesaAtual;
         
     }
@@ -344,9 +407,30 @@ public class Unidade : MonoBehaviour
                     vidaMaximaAtual *= 1 + modificador.valor;
                     break;
             }
+       }
+
+        if (RunManager.Instance != null)
+        {
+            foreach (EventBuff eventBuff in RunManager.Instance.Dados.eventBuffs)
+            {
+                if (eventBuff.atributo != UnitStatus.StatsType.vida) continue;
+
+                switch (eventBuff.tipoModificador)
+                {
+                    case TipoModificador.flat:
+                        vidaMaximaAtual += eventBuff.valor;
+                        break;
+
+                    case TipoModificador.porcentagem:
+                        vidaMaximaAtual *= 1 + eventBuff.valor;
+                        break;
+                }
+            }
+
         }
 
-       return vidaMaximaAtual; 
+
+        return vidaMaximaAtual; 
     }
 
     public float GetVidaAtual()
@@ -367,14 +451,30 @@ public class Unidade : MonoBehaviour
                 case TipoModificador.flat:
                     manaMaximaAtual += modificador.valor;
                     break;
-
                 case TipoModificador.porcentagem:
                     manaMaximaAtual *= 1 + modificador.valor;
                     break;
             }
         }
+        if (RunManager.Instance != null)
+        {
+            foreach (EventBuff eventBuff in RunManager.Instance.Dados.eventBuffs)
+            {
+                if (eventBuff.atributo != UnitStatus.StatsType.mana) continue;
 
-       return manaMaximaAtual;
+                switch (eventBuff.tipoModificador)
+                {
+                    case TipoModificador.flat:
+                        manaMaximaAtual += eventBuff.valor;
+                        break;
+                    case TipoModificador.porcentagem:
+                        manaMaximaAtual *= 1 + eventBuff.valor;
+                        break;
+                }
+            }
+        }
+
+        return manaMaximaAtual;
     }
     public int GetMovimentoAtual()
     {
@@ -392,6 +492,26 @@ public class Unidade : MonoBehaviour
                     movimentoAtual *= (int)(1 + modificador.valor);
                     break;
             }
+        }
+
+        if (RunManager.Instance != null)
+        {
+            foreach (EventBuff eventBuff in RunManager.Instance.Dados.eventBuffs)
+            {
+                if (eventBuff.atributo != UnitStatus.StatsType.movimento) continue;
+
+                switch (eventBuff.tipoModificador)
+                {
+                    case TipoModificador.flat:
+                        movimentoAtual += (int)eventBuff.valor;
+                        break;
+
+                    case TipoModificador.porcentagem:
+                        movimentoAtual *= 1 + (int)eventBuff.valor;
+                        break;
+                }
+            }
+
         }
 
         return movimentoAtual;
