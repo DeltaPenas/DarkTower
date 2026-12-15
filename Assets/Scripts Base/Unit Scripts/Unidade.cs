@@ -452,10 +452,7 @@ public class Unidade : MonoBehaviour
     }
     public void LimparModificações()
     {
-        foreach(StatusModifier mod in modificadores)
-        {
-            modificadores.Remove(mod);
-        }
+        modificadores.Clear();
     }
 
     public void AtualizarCondicoes()

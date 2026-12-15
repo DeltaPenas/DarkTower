@@ -2252,7 +2252,7 @@ Camera:
   far clip plane: 1000
   field of view: 60
   orthographic: 1
-  orthographic size: 4.5
+  orthographic size: 6
   m_Depth: -1
   m_CullingMask:
     serializedVersion: 2
@@ -2277,7 +2277,7 @@ Transform:
   m_GameObject: {fileID: 519420028}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0, y: 0, z: -10}
+  m_LocalPosition: {x: 9.15, y: -0.71, z: -10}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -4157,6 +4157,7 @@ GameObject:
   - component: {fileID: 782981031}
   - component: {fileID: 782981032}
   - component: {fileID: 782981033}
+  - component: {fileID: 782981034}
   m_Layer: 0
   m_Name: CombatManager
   m_TagString: Untagged
@@ -4180,6 +4181,7 @@ MonoBehaviour:
   altura: 6
   tilePrefab: {fileID: 716568890149431558, guid: 557b134c35cdc5f43bb69cdc7140260f, type: 3}
   camPos: {fileID: 519420032}
+  cellSize: {x: 1, y: 1}
 --- !u!4 &782981027
 Transform:
   m_ObjectHideFlags: 0
@@ -4305,6 +4307,23 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::InitiativeManager
   fila: []
+--- !u!114 &782981034
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 782981025}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8d25d73bf01b1dc4a8109edc1a239c64, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ArenaController
+  gridManager: {fileID: 782981026}
+  camPos: {fileID: 519420032}
+  largura: 12
+  altura: 6
+  salaDeTestes: {fileID: 2889556212671007660, guid: de672f91272e24c45be8471b9d49556b, type: 3}
 --- !u!1 &785441042
 GameObject:
   m_ObjectHideFlags: 0
@@ -7947,67 +7966,6 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1494200822}
   m_CullTransparentMesh: 1
---- !u!1001 &1512215753
-PrefabInstance:
-  m_ObjectHideFlags: 0
-  serializedVersion: 2
-  m_Modification:
-    serializedVersion: 3
-    m_TransformParent: {fileID: 0}
-    m_Modifications:
-    - target: {fileID: 5603352257572321932, guid: de672f91272e24c45be8471b9d49556b, type: 3}
-      propertyPath: m_Name
-      value: Sala  De Teste
-      objectReference: {fileID: 0}
-    - target: {fileID: 5603352257572321932, guid: de672f91272e24c45be8471b9d49556b, type: 3}
-      propertyPath: m_IsActive
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 5710493976894208857, guid: de672f91272e24c45be8471b9d49556b, type: 3}
-      propertyPath: m_LocalPosition.x
-      value: 0.22138345
-      objectReference: {fileID: 0}
-    - target: {fileID: 5710493976894208857, guid: de672f91272e24c45be8471b9d49556b, type: 3}
-      propertyPath: m_LocalPosition.y
-      value: 2.0094109
-      objectReference: {fileID: 0}
-    - target: {fileID: 5710493976894208857, guid: de672f91272e24c45be8471b9d49556b, type: 3}
-      propertyPath: m_LocalPosition.z
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 5710493976894208857, guid: de672f91272e24c45be8471b9d49556b, type: 3}
-      propertyPath: m_LocalRotation.w
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 5710493976894208857, guid: de672f91272e24c45be8471b9d49556b, type: 3}
-      propertyPath: m_LocalRotation.x
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 5710493976894208857, guid: de672f91272e24c45be8471b9d49556b, type: 3}
-      propertyPath: m_LocalRotation.y
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 5710493976894208857, guid: de672f91272e24c45be8471b9d49556b, type: 3}
-      propertyPath: m_LocalRotation.z
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 5710493976894208857, guid: de672f91272e24c45be8471b9d49556b, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.x
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 5710493976894208857, guid: de672f91272e24c45be8471b9d49556b, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.y
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 5710493976894208857, guid: de672f91272e24c45be8471b9d49556b, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.z
-      value: 0
-      objectReference: {fileID: 0}
-    m_RemovedComponents: []
-    m_RemovedGameObjects: []
-    m_AddedGameObjects: []
-    m_AddedComponents: []
-  m_SourcePrefab: {fileID: 100100000, guid: de672f91272e24c45be8471b9d49556b, type: 3}
 --- !u!1 &1516772063
 GameObject:
   m_ObjectHideFlags: 0
@@ -10768,4 +10726,3 @@ SceneRoots:
   - {fileID: 1392606312}
   - {fileID: 1156450684}
   - {fileID: 1906741312}
-  - {fileID: 1512215753}

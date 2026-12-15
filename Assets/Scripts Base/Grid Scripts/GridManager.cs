@@ -16,7 +16,7 @@ public class GridManager : MonoBehaviour
     private void Awake()
     {
         Instance = this;
-        GerarGrid();
+        //GerarGrid();
     }
 
     private static readonly Vector2Int[] direcoes =
@@ -91,6 +91,7 @@ public class GridManager : MonoBehaviour
                 tiles[x, y] = newTile;
             }
         }
+    
 
     }
 
