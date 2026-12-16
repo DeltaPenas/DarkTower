@@ -8,7 +8,6 @@ public class EventBuff
     public TipoStatus status;
     public TipoModificador tipoModificador;
     public float valor;
-    public int duracao;
 
 }
 

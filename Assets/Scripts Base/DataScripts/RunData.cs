@@ -9,6 +9,7 @@ public class RunData
     public int qtdInimigos;
     public int qtdPartidas;
     public List<UnitData> unidadesVivas = new();
+    public List<Item> inventarioSalvo = new();
     public List<EventBuff> eventBuffs = new();
     public bool equipeInicializada;
 

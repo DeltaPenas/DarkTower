@@ -18,4 +18,12 @@ public class EventData : ScriptableObject
     public StatusModifier modifierBuff;
     public List<ItemData> item;
 
+    [Header("EventBuff Info (Caso seja do tipo Buff)")]
+    public string nomeBuff;
+    public UnitStatus.StatsType atributoBuff;
+    public TipoStatus statusBuff;
+    public TipoModificador tipoModificadorBuff;
+    public float valorBuff;
+
+
 }
