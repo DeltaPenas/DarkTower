@@ -12,6 +12,8 @@ public class RunData
     public List<ItemData> inventarioSalvo = new();
     public List<EventBuff> eventBuffs = new();
     public bool equipeInicializada;
+    public int coins;
+    public int energy;
 
     public RunData()
     {

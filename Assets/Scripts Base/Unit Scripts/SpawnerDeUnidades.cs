@@ -20,6 +20,14 @@ public class SpawnerDeUnidades : MonoBehaviour
 
     public void Start()
     {
+
+        PrepararCombate();
+
+
+    }
+
+    public void PrepararCombate()
+    {
         InicializarEquipe();
 
         SpawnarAliados();
@@ -27,7 +35,9 @@ public class SpawnerDeUnidades : MonoBehaviour
 
         TurnManager.Instance.CarregarUiDeUnidades();
         TurnManager.Instance.IniciarCombate();
+
     }
+
 
     private void Spawn(UnitData unitData, Tile tile)
     {

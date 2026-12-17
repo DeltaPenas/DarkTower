@@ -10,6 +10,7 @@ public class BattleEventManager : MonoBehaviour
 
     public void ExecutarEvento(EventData evento)
     {
+        if (RunManager.Instance.Dados.energy < evento.custoEnergia) return;
 
         switch (evento.tipoDeEvento)
         {
@@ -18,6 +19,7 @@ public class BattleEventManager : MonoBehaviour
                 ChamarEventoUnidadeEspecifica(evento, 0);
                 break;
             case EventEnum.EspecificItem:
+
                 ChamarEventoItemEspecifico(evento, 0);
                 break;
             case EventEnum.RandomCharacter:
@@ -31,6 +33,22 @@ public class BattleEventManager : MonoBehaviour
             case EventEnum.RandomItem:
 
                 ChamarEventoItemAleatorio(evento);
+                break;
+            case EventEnum.Store:
+
+                ChamarEventoLoja(evento);
+                break;
+            case EventEnum.CombatNormal:
+
+                ChamarEventoCombateNormal(evento);
+                break;
+            case EventEnum.CombatHard:
+
+                ChamarEventoCombateDificil(evento);
+                break;
+            case EventEnum.Boss:
+
+                ChamarEventoBoss(evento);
                 break;
         }
 
@@ -50,6 +68,11 @@ public class BattleEventManager : MonoBehaviour
             Debug.Log("aducionando buff de teste:" + buffteste);
         }
         
+    }
+
+    public void ChamarTelaDeEventos()
+    {
+
     }
 
 
@@ -86,6 +109,10 @@ public class BattleEventManager : MonoBehaviour
         int randomIndex = UnityEngine.Random.Range(0, eventData.item.Count);
         RunManager.Instance.Dados.inventarioSalvo.Add(eventData.item[randomIndex]);
     }
+    private void ChamarEventoLoja(EventData eventData) { }
+    private void ChamarEventoCombateNormal(EventData eventData) { }
+    private void ChamarEventoCombateDificil(EventData eventData) { }
+    private void ChamarEventoBoss(EventData eventData) { }
 
 
 

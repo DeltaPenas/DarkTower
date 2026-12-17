@@ -14,6 +14,9 @@ public class EventData : ScriptableObject
     public Sprite icone;
     public EventRarityEnum raridade;
 
+    [Header("Custo do evento")]
+    public int custoEnergia;
+
     [Header("Referencias")]
     public List<UnitData> unidades;
     public StatusModifier modifierBuff;

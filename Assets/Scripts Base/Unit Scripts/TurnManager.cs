@@ -249,7 +249,12 @@ public class TurnManager : MonoBehaviour
     {
         return unidade != null && !unidade.EstaMorta && unidade == unidadeAtual && unidade.unitData.Team == Team.Player;
     }
-   
+
+    public void ConcluirCombate(EventData evento)
+    {
+        RunManager.Instance.Dados.energy += evento.energiaRecebida;
+    }
+
 
     private void OnDestroy()
     {

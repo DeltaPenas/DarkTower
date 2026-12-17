@@ -57,6 +57,8 @@ public class ResultMenu : MonoBehaviour
         SceneManager.LoadScene(SceneManager.GetActiveScene().buildIndex);
     }
 
+    
+
 
 
 
