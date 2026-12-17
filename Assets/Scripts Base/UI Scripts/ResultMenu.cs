@@ -48,7 +48,7 @@ public class ResultMenu : MonoBehaviour
         RunManager.Instance.Dados.qtdPartidas++;
         RunManager.Instance.Dados.qtdInimigos++;
 
-        SceneManager.LoadScene(SceneManager.GetActiveScene().buildIndex);
+        CombatManager.Instance.VoltarParaEventos();
 
     }
     public void ReiniciarRun()

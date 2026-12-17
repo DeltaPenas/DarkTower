@@ -28,14 +28,21 @@ public class SpawnerDeUnidades : MonoBehaviour
 
     public void PrepararCombate()
     {
+        CombatData combate = RunManager.Instance.Dados.combateAtual;
+
+        if (combate == null)
+        {
+            Debug.LogError("Nenhum combate foi selecionado!");
+            return;
+        }
+
         InicializarEquipe();
 
         SpawnarAliados();
-        SpawnarInimigos();
+        SpawnarInimigos(combate);
 
         TurnManager.Instance.CarregarUiDeUnidades();
         TurnManager.Instance.IniciarCombate();
-
     }
 
 
@@ -75,13 +82,21 @@ public class SpawnerDeUnidades : MonoBehaviour
         return unidadesInimigas[index];
     }
 
-    private void SpawnarInimigos()
+    private void SpawnarInimigos(CombatData combate)
     {
-        for (int i = 1; i <= RunManager.Instance.Dados.qtdInimigos; i++)
+        if (combate.inimigos == null || combate.inimigos.Count == 0)
+        {
+            Debug.LogError("O combate não possui inimigos configurados!");
+            return;
+        }
+
+        for (int i = 0; i < RunManager.Instance.Dados.qtdInimigos; i++)
         {
             Tile tileLivre = GridManager.Instance.GetTileAleatorioLivre();
 
-            Spawn(GetInimigoValidoAleatorio().unitData, tileLivre);
+            int index = Random.Range(0, combate.inimigos.Count);
+
+            Spawn(combate.inimigos[index], tileLivre);
         }
     }
 

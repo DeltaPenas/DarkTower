@@ -5,8 +5,17 @@ using UnityEngine;
 
 public class BattleEventManager : MonoBehaviour
 {
-    
-    
+    [SerializeField] public EventData eventoDeCombateTeste ;
+    public void Update()
+    {
+        if (Input.GetKeyDown(KeyCode.A))
+        {
+            ExecutarEvento(eventoDeCombateTeste);
+        }
+        
+    }
+
+
 
     public void ExecutarEvento(EventData evento)
     {
@@ -54,6 +63,7 @@ public class BattleEventManager : MonoBehaviour
 
         
     }
+    /*
     void Update()
     {
         if (Input.GetKeyDown(KeyCode.A))
@@ -68,7 +78,7 @@ public class BattleEventManager : MonoBehaviour
             Debug.Log("aducionando buff de teste:" + buffteste);
         }
         
-    }
+    }*/
 
     public void ChamarTelaDeEventos()
     {
@@ -109,9 +119,16 @@ public class BattleEventManager : MonoBehaviour
         int randomIndex = UnityEngine.Random.Range(0, eventData.item.Count);
         RunManager.Instance.Dados.inventarioSalvo.Add(eventData.item[randomIndex]);
     }
-    private void ChamarEventoLoja(EventData eventData) { }
-    private void ChamarEventoCombateNormal(EventData eventData) { }
-    private void ChamarEventoCombateDificil(EventData eventData) { }
+    private void ChamarEventoLoja(EventData eventData) {
+        
+    }
+    private void ChamarEventoCombateNormal(EventData eventData) {
+
+        CombatManager.Instance.IniciarCombate(eventData.combat);
+
+    }
+    private void ChamarEventoCombateDificil(EventData eventData) {
+    }
     private void ChamarEventoBoss(EventData eventData) { }
 
 

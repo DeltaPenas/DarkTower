@@ -17,6 +17,8 @@ public class CombatManager : MonoBehaviour
     private void Awake()
     {
         Instance = this;
+
+
     }
 
     //chamado na EventScene
@@ -28,14 +30,17 @@ public class CombatManager : MonoBehaviour
             Debug.LogError("Combate não encontrado");
             return;
         }
+
         RunManager.Instance.Dados.combateAtual = combate;
         SceneManager.LoadScene(cenaCombate);
 
     }
 
-    public void VitoriaCombate()
+    public void RegistrarVitoria()
     {
-        if (combateFinalizado) return;
+        if (combateFinalizado)
+            return;
+
         combateFinalizado = true;
 
         CombatData combate = RunManager.Instance.Dados.combateAtual;
@@ -46,18 +51,21 @@ public class CombatManager : MonoBehaviour
             return;
         }
 
-        RunManager.Instance.Dados.coins += combate.moedas;
         RunManager.Instance.Dados.energy += combate.energia;
+        RunManager.Instance.Dados.coins += combate.moedas;
         RunManager.Instance.Dados.combatesConcluidos++;
 
         RunManager.Instance.AtualizarUnidadesVivas();
-        //metodo futuro pra verificar o inventario
-        Debug.Log("Combate concluído! Recompensas entregues.");
 
+        Debug.Log("Recompensas do combate entregues!");
+    }
+
+    public void VoltarParaEventos()
+    {
         SceneManager.LoadScene(cenaEventos);
     }
 
-     private void OnDestroy()
+    private void OnDestroy()
     {
         if (Instance == this) Instance = null;
     }

@@ -201,8 +201,7 @@ public class TurnManager : MonoBehaviour
 
             SetEstado(EstadoDoCombate.Finished);
 
-            RunManager.Instance.AtualizarUnidadesVivas();
-            
+            CombatManager.Instance.RegistrarVitoria();
 
             ActionMenu.Instance.ConfigurarTelaDeResultado(Team.Player);
         }
