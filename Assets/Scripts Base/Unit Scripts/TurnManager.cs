@@ -93,17 +93,18 @@ public class TurnManager : MonoBehaviour
 
         initiativeManager.ConstruirFila(todasUnidades);
 
-        Unidade primeira = initiativeManager.GetUnidadeAtual();
-
-        if(todasUnidades.Count <= 0)
+        if (todasUnidades.Count <= 0)
         {
             Debug.Log("Não há unidades para iniciar o combate.");
             return;
         }
-       
+
+        initiativeManager.ConstruirFila(todasUnidades);
+
+        Unidade primeira = initiativeManager.GetUnidadeAtual();
 
         IniciarTurno(primeira);
-        
+
     }
 
     private void IniciarTurno(Unidade unidade)

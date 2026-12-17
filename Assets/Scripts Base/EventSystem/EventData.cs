@@ -14,8 +14,10 @@ public class EventData : ScriptableObject
     public Sprite icone;
     public EventRarityEnum raridade;
 
-    [Header("Custo do evento")]
+
+    [Header("Energia")]
     public int custoEnergia;
+    public int energiaRecebida;
 
     [Header("Referencias")]
     public List<UnitData> unidades;
@@ -29,5 +31,7 @@ public class EventData : ScriptableObject
     public TipoModificador tipoModificadorBuff;
     public float valorBuff;
 
+    [Header("Referencia caso seja combate")]
+    public CombatData combat;
 
 }

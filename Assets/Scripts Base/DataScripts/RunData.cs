@@ -15,6 +15,9 @@ public class RunData
     public int coins;
     public int energy;
 
+    public CombatData combateAtual;
+    public int combatesConcluidos;
+
     public RunData()
     {
         qtdInimigos = 1;
