@@ -19,8 +19,6 @@ public class UnitManager : MonoBehaviour
     public ModoSelecao ModoAtual { get; private set; } = ModoSelecao.Nenhum;
     private List<Tile> tilesDestacadas = new();
     public List<GameObject> prefabEfeitos;
-    public List<ItemData> itensDeTeste;
-    public AttackData ataqueTeste;
     public bool unidadeEmMovimento;
     public Inventario Inventario { get; private set; }
     public InventarioController inventarioController;
@@ -44,22 +42,10 @@ public class UnitManager : MonoBehaviour
     }
 
 
-    public void Update()
-    {
-        if (Input.GetKeyDown(KeyCode.A))
-        {
-            foreach (ItemData data in itensDeTeste)
-        {
-            Inventario.Adicionar(data, 1);
-            
-
-        }
-        }
-    }
-
+ 
     public void CarregarInventario()
     {
-        foreach (ItemData data in itensDeTeste)
+        foreach (ItemData data in RunManager.Instance.Dados.inventarioSalvo)
         {
             Inventario.Adicionar(data, 1);
             
@@ -158,7 +144,6 @@ public class UnitManager : MonoBehaviour
     {
         foreach (Tile tile in tilesDestacadas)
         {
-            //if (tile.UnidadeAtual.EstaMorta) continue;
             tile.RestaurarVisual();
         }
 

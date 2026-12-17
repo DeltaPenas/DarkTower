@@ -4,5 +4,9 @@ public enum EventEnum
     EspecificCharacter,
     PartyBuff,
     RandomItem,
-    EspecificItem
+    EspecificItem,
+    Store,
+    CombatNormal,
+    CombatHard,
+    Boss,
 }

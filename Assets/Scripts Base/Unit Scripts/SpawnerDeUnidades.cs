@@ -10,12 +10,6 @@ public class SpawnerDeUnidades : MonoBehaviour
 
     [SerializeField] public List<Unidade> unidadesAliadas;
     [SerializeField] public List<Unidade> unidadesInimigas;
-
-    [SerializeField] private Unidade unidadeMago;
-    [SerializeField] private Unidade unidadeGuarda;
-    [SerializeField] private Unidade unidadeClerigo;
-
-
     [SerializeField] private GridManager grid;
 
     public void Awake()

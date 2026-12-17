@@ -4213,16 +4213,10 @@ MonoBehaviour:
   todasUnidades: []
   unidadesAliadas:
   - {fileID: 1967543027099041983, guid: 8ed68fd7102886f41958c94a90260fae, type: 3}
-  - {fileID: 4292570814440950878, guid: f2412a9dc410d874d9c5541b4065e349, type: 3}
-  - {fileID: 7511086609440051412, guid: fb6a6f18a54807343ac3797eec266250, type: 3}
-  - {fileID: 405340339525188967, guid: f12bf743c48d0fe4490770b795b6a7b3, type: 3}
   unidadesInimigas:
   - {fileID: 3296546943767006039, guid: 887fd71e10864244aacc1608c51615d9, type: 3}
   - {fileID: 879997671833698369, guid: 191c01d7642cf2649b95f2793dc7244a, type: 3}
   - {fileID: 879997671833698369, guid: 191c01d7642cf2649b95f2793dc7244a, type: 3}
-  unidadeMago: {fileID: 4292570814440950878, guid: f2412a9dc410d874d9c5541b4065e349, type: 3}
-  unidadeGuarda: {fileID: 1967543027099041983, guid: 8ed68fd7102886f41958c94a90260fae, type: 3}
-  unidadeClerigo: {fileID: 7511086609440051412, guid: fb6a6f18a54807343ac3797eec266250, type: 3}
   grid: {fileID: 782981026}
 --- !u!114 &782981029
 MonoBehaviour:
@@ -4243,12 +4237,6 @@ MonoBehaviour:
   attackExecutor: {fileID: 0}
   prefabEfeitos:
   - {fileID: 0}
-  itensDeTeste:
-  - {fileID: 11400000, guid: ebe1a513a76cbf448a1588f4d9a93776, type: 2}
-  - {fileID: 11400000, guid: c0d0c1bda0ce7cd4181950d5191b0363, type: 2}
-  - {fileID: 11400000, guid: 1eca59f3af62b51499a3927721735eb2, type: 2}
-  - {fileID: 11400000, guid: 454cecf7a3315c5499f3c53b4660d774, type: 2}
-  ataqueTeste: {fileID: 11400000, guid: a46458f51d17482458a9f9bb843f06dd, type: 2}
   unidadeEmMovimento: 0
   inventarioController: {fileID: 1846045692}
 --- !u!114 &782981030
@@ -9794,6 +9782,7 @@ MonoBehaviour:
     qtdInimigos: 1
     qtdPartidas: 1
     unidadesVivas: []
+    inventarioSalvo: []
     equipeInicializada: 0
 --- !u!1 &1920809937
 GameObject:

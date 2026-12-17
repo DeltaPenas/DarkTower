@@ -12,6 +12,7 @@ public class EventData : ScriptableObject
     public EventEnum tipoDeEvento;
     public string descriçãoDoEvento;
     public Sprite icone;
+    public EventRarityEnum raridade;
 
     [Header("Referencias")]
     public List<UnitData> unidades;
