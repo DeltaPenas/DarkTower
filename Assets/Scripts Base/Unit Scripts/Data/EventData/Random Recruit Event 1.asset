@@ -17,6 +17,8 @@ MonoBehaviour:
   "descri\xE7\xE3oDoEvento": Who is coming?
   icone: {fileID: -4245146045422966859, guid: b81635c736f85fd4c903acab31fb2882, type: 3}
   raridade: 2
+  custoEnergia: 5
+  energiaRecebida: 0
   unidades:
   - {fileID: 11400000, guid: a61d3cad212946944874c0e024b69aed, type: 2}
   item: []
@@ -25,3 +27,4 @@ MonoBehaviour:
   statusBuff: 0
   tipoModificadorBuff: 0
   valorBuff: 0
+  combat: {fileID: 0}

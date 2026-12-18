@@ -10,17 +10,20 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: e98c9b9a141b25b4290e9ef76896b53e, type: 3}
-  m_Name: Blessing of strength I Event Data
+  m_Name: Blessing of  Defense I Event Data 2
   m_EditorClassIdentifier: Assembly-CSharp::EventData
-  nomeDoEvento: Blessing of strength I
-  tipoDeEvento: 0
-  "descri\xE7\xE3oDoEvento": A force fills your party (+0.5 Attack)
-  icone: {fileID: 21300000, guid: 976b6a84578e16b4bacaad6adc54c24c, type: 3}
+  nomeDoEvento: Blessing of defense I
+  tipoDeEvento: 2
+  "descri\xE7\xE3oDoEvento": A force fills your party (+0.5 defense)
+  icone: {fileID: 21300000, guid: 19ec0099b89d9f943aacf8cb0f4bbe31, type: 3}
   raridade: 1
+  custoEnergia: 5
+  energiaRecebida: 0
   unidades: []
   item: []
-  nomeBuff: Blessing of strength I
-  atributoBuff: 1
-  statusBuff: 0
+  nomeBuff: Blessing of Defense I
+  atributoBuff: 5
+  statusBuff: 1
   tipoModificadorBuff: 0
-  valorBuff: 0.5
+  valorBuff: 0.2
+  combat: {fileID: 0}

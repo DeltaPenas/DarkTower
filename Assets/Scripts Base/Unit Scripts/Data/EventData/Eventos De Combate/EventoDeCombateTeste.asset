@@ -12,13 +12,13 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: e98c9b9a141b25b4290e9ef76896b53e, type: 3}
   m_Name: EventoDeCombateTeste
   m_EditorClassIdentifier: Assembly-CSharp::EventData
-  nomeDoEvento: Evento Combate Teste
+  nomeDoEvento: Evento Combate Normal
   tipoDeEvento: 6
   "descri\xE7\xE3oDoEvento": Evento Combate Teste
   icone: {fileID: 7677187071492219460, guid: 9b6ee9008fd1bbc4888f989675860ee3, type: 3}
   raridade: 0
   custoEnergia: 0
-  energiaRecebida: 3
+  energiaRecebida: 0
   unidades: []
   item: []
   nomeBuff: 

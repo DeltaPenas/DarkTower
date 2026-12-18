@@ -1,25 +1,32 @@
+using NUnit.Framework;
 using System;
+using System.Collections.Generic;
 using System.Diagnostics.Tracing;
 using System.Net.Http.Headers;
 using UnityEngine;
 
+
 public class BattleEventManager : MonoBehaviour
 {
     [SerializeField] public EventData eventoDeCombateTeste ;
-    public void Update()
-    {
-        if (Input.GetKeyDown(KeyCode.A))
-        {
-            ExecutarEvento(eventoDeCombateTeste);
-        }
-        
-    }
+
+    [Header("Catalogo de eventos")]
+
+    [SerializeField] private List<EventData> eventosNaoCombate;
+    [SerializeField] private EventData combateNormal;
+    [SerializeField] private EventData combateDificil;
+    [SerializeField] private EventData boss;
+    [SerializeField] private EventData loja;
+
 
 
 
     public void ExecutarEvento(EventData evento)
     {
-        if (RunManager.Instance.Dados.energy < evento.custoEnergia) return;
+        if (RunManager.Instance.Dados.energy < evento.custoEnergia) {
+            Debug.Log("Energia insuficiente");
+                return;
+        } 
 
         switch (evento.tipoDeEvento)
         {
@@ -61,28 +68,59 @@ public class BattleEventManager : MonoBehaviour
                 break;
         }
 
-        
-    }
-    /*
-    void Update()
-    {
-        if (Input.GetKeyDown(KeyCode.A))
+        // Desconta a energia após executar o evento
+        if (evento.tipoDeEvento != EventEnum.CombatNormal &&
+            evento.tipoDeEvento != EventEnum.CombatHard &&
+            evento.tipoDeEvento != EventEnum.Boss)
         {
-            EventBuff buffteste = new EventBuff();
-            buffteste.atributo = UnitStatus.StatsType.ataque;
-            buffteste.status = TipoStatus.Ataque;
-            buffteste.tipoModificador = TipoModificador.flat;
-            buffteste.valor = 1;
-
-            RunManager.Instance.Dados.eventBuffs.Add(buffteste);
-            Debug.Log("aducionando buff de teste:" + buffteste);
+            RunManager.Instance.Dados.energy -= evento.custoEnergia;
         }
-        
-    }*/
 
-    public void ChamarTelaDeEventos()
+
+    }
+
+    public List<EventData> GerarEventos()
     {
+        List<EventData> eventos = new();
 
+        int combatesConcluidos = RunManager.Instance.Dados.combatesConcluidos;
+
+        //Eventos obrigatorios
+        if (combatesConcluidos >= 5)
+        {
+            eventos.Add(boss);
+            return eventos;
+        }
+        else
+        {
+            eventos.Add(combateNormal);
+            eventos.Add(combateDificil);
+        }
+
+        
+        int quantidade = 3;
+
+        List<EventData> disponiveis = new(eventosNaoCombate);
+
+        //Chance de 50% de incluir a loja
+        bool incluirLoja = UnityEngine.Random.value <= 0.5f;
+
+        if (incluirLoja)
+        {
+            eventos.Add(loja);
+            quantidade--;
+        }
+
+        
+        for (int i = 0; i < quantidade && disponiveis.Count > 0; i++)
+        {
+            int index = UnityEngine.Random.Range(0, disponiveis.Count);
+
+            eventos.Add(disponiveis[index]);
+            disponiveis.RemoveAt(index);
+        }
+
+        return eventos;
     }
 
 
@@ -92,6 +130,7 @@ public class BattleEventManager : MonoBehaviour
         int randomIndex = UnityEngine.Random.Range(0, eventData.unidades.Count);
         RunManager.Instance.Dados.unidadesVivas.Add(eventData.unidades[randomIndex]);
     }
+
     private void ChamarEventoUnidadeEspecifica(EventData eventData, int index)
     {
         RunManager.Instance.Dados.unidadesVivas.Add(eventData.unidades[index]);
@@ -128,8 +167,11 @@ public class BattleEventManager : MonoBehaviour
 
     }
     private void ChamarEventoCombateDificil(EventData eventData) {
+        CombatManager.Instance.IniciarCombate(eventData.combat);
     }
-    private void ChamarEventoBoss(EventData eventData) { }
+    private void ChamarEventoBoss(EventData eventData) {
+        CombatManager.Instance.IniciarCombate(eventData.combat);
+    }
 
 
 

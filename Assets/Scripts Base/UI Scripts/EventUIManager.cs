@@ -1,16 +1,46 @@
+using System.Collections.Generic;
 using UnityEngine;
 
 public class EventUIManager : MonoBehaviour
 {
-    // Start is called once before the first execution of Update after the MonoBehaviour is created
-    void Start()
+    public GameObject CartaDeEventoPreb;
+    public int quantidadeDeEventos = 5;
+    private BattleEventManager eventManager;
+    
+
+
+    private void Awake()
     {
-        
+        eventManager = FindAnyObjectByType<BattleEventManager>();
     }
 
-    // Update is called once per frame
-    void Update()
+    private void Start()
     {
-        
+        List<EventData> eventos = eventManager.GerarEventos();
+
+        foreach (EventData evento in eventos)
+        {
+            GameObject card = Instantiate(CartaDeEventoPreb, transform);
+
+            EventCard newEventCard = card.GetComponent<EventCard>();
+            newEventCard.ConfigurarCarta(evento);
+        }
+    }
+
+
+
+    public void IniciarEvento(EventData evento)
+    {
+        eventManager.ExecutarEvento(evento);
+    }
+
+    public void InstanciarCartasDeEventos()
+    {
+        for(int i = 1; i <= quantidadeDeEventos; i++)
+        {
+            GameObject card = Instantiate(CartaDeEventoPreb, transform); 
+            EventCard newEventCard = card.GetComponent<EventCard>();
+            newEventCard.ConfigurarCarta(eventManager.eventoDeCombateTeste);
+        }
     }
 }

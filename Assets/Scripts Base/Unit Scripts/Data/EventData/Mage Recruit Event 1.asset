@@ -15,8 +15,10 @@ MonoBehaviour:
   nomeDoEvento: The Mage
   tipoDeEvento: 1
   "descri\xE7\xE3oDoEvento": a new ally approaches
-  icone: {fileID: -4364363857097155388, guid: 6074dc2536a98d043b756df2f4268815, type: 3}
+  icone: {fileID: 3709949130059494524, guid: 0f3d1df6c27ccc647a0c93508386a45e, type: 3}
   raridade: 2
+  custoEnergia: 10
+  energiaRecebida: 0
   unidades:
   - {fileID: 11400000, guid: eaec0a0b2aa8e0e4281944b703024214, type: 2}
   item: []
@@ -25,3 +27,4 @@ MonoBehaviour:
   statusBuff: 0
   tipoModificadorBuff: 0
   valorBuff: 0
+  combat: {fileID: 0}

@@ -45,11 +45,7 @@ public class ResultMenu : MonoBehaviour
     }
     public void ContinuarRun()
     {
-        RunManager.Instance.Dados.qtdPartidas++;
-        RunManager.Instance.Dados.qtdInimigos++;
-
         CombatManager.Instance.VoltarParaEventos();
-
     }
     public void ReiniciarRun()
     {

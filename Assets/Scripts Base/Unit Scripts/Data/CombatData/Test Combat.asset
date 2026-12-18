@@ -15,8 +15,7 @@ MonoBehaviour:
   nome: Test Combat
   inimigos:
   - {fileID: 11400000, guid: f9183ab87ff823645af9301d85d7fe64, type: 2}
-  - {fileID: 11400000, guid: 4433b659830ad7e4b9db4b77d211a648, type: 2}
   quantidadeMinima: 1
-  quantidadeMaxima: 2
-  energia: 3
+  quantidadeMaxima: 1
+  energia: 2
   moedas: 3

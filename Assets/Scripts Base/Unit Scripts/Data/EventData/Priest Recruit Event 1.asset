@@ -17,6 +17,8 @@ MonoBehaviour:
   "descri\xE7\xE3oDoEvento": a new ally approaches
   icone: {fileID: -2947257521352470914, guid: 52e3820b59b130343a70e8ce5f5ec238, type: 3}
   raridade: 2
+  custoEnergia: 10
+  energiaRecebida: 0
   unidades:
   - {fileID: 11400000, guid: c61976bc50757974da028942ba8fcbe5, type: 2}
   item: []
@@ -25,3 +27,4 @@ MonoBehaviour:
   statusBuff: 0
   tipoModificadorBuff: 0
   valorBuff: 0
+  combat: {fileID: 0}
