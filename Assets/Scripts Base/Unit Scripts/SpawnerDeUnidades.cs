@@ -90,7 +90,9 @@ public class SpawnerDeUnidades : MonoBehaviour
             return;
         }
 
-        for (int i = 0; i < RunManager.Instance.Dados.qtdInimigos; i++)
+        int quantidadeDeInimigosNoCombate = UnityEngine.Random.Range(RunManager.Instance.Dados.combateAtual.quantidadeMinima, RunManager.Instance.Dados.combateAtual.quantidadeMaxima);
+
+        for (int i = 0; i < quantidadeDeInimigosNoCombate; i++)
         {
             Tile tileLivre = GridManager.Instance.GetTileAleatorioLivre();
 

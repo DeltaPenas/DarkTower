@@ -34,6 +34,8 @@ public class EventCard : MonoBehaviour
         {
             Debug.LogError("Evento não incializado ou não encontrado, verificar se ele foi passado de forma correta no ConfigurarCarta()");
         }
+
+        eventManagerUI.AtualizarInformaçõesDoPlayer();
         
     }
 

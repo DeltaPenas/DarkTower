@@ -274,19 +274,19 @@ public void ClicarTile(Tile tile)
         EntrarModoAtaque();
     }
 
-    private bool ValidarMana(Unidade unidade, AttackData attackData)
+    
+
+    private bool ValidarMana(Unidade unidade, AttackData ataque)
     {
-        if(unidade.recursosUnidade.manaAtual >= attackData.custoMana)
-        {
-            return  true;
-        }
-        else
-        {
-            Debug.Log("Mana Insuficiente");
+        if (unidade.recursosUnidade.manaAtual < ataque.custoMana) {
+            Debug.Log("Mana insuficiente");
             return false;
         }
+        
 
+        return true;
     }
+
 
     private IEnumerator ExecutarAtaque(Tile tile)
     {
@@ -294,7 +294,8 @@ public void ClicarTile(Tile tile)
         
         if(!attackResolver.ValidarAlvo(unidadeSelecionada, tile.UnidadeAtual, ataqueSelecionado)) yield return null;
 
-        if(!ValidarMana(unidadeSelecionada, ataqueSelecionado)) yield return null;
+        if(!ValidarMana(unidadeSelecionada, ataqueSelecionado)) yield break;
+
         unidadeSelecionada.PerderMana(ataqueSelecionado.custoMana);
 
         yield return attackExecutor.Executar(unidadeSelecionada, ataqueSelecionado, tile);

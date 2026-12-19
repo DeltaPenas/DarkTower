@@ -26,4 +26,5 @@ MonoBehaviour:
   statusBuff: 0
   tipoModificadorBuff: 0
   valorBuff: 0
-  combat: {fileID: 11400000, guid: 4cac2ce8e1797a4419c0c73fc246e2c8, type: 2}
+  combat: {fileID: 11400000, guid: 371ceff4d99f6aa44b47e8b52d2a9f83, type: 2}
+  cartaAlocada: {fileID: 0}

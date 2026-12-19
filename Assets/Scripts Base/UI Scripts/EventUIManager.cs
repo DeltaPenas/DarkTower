@@ -1,12 +1,24 @@
 using System.Collections.Generic;
+using TMPro;
 using UnityEngine;
 
 public class EventUIManager : MonoBehaviour
 {
+    [Header("Referencias dos eventos")]
+
     public GameObject CartaDeEventoPreb;
     public int quantidadeDeEventos = 5;
     private BattleEventManager eventManager;
-    
+
+    [Header("Informações Do Player")]
+    public TextMeshProUGUI textSalasConcluidas;
+    public TextMeshProUGUI textEnergia;
+    public TextMeshProUGUI textMoedas;
+
+
+
+
+
 
 
     private void Awake()
@@ -25,6 +37,8 @@ public class EventUIManager : MonoBehaviour
             EventCard newEventCard = card.GetComponent<EventCard>();
             newEventCard.ConfigurarCarta(evento);
         }
+
+        AtualizarInformaçõesDoPlayer();
     }
 
 
@@ -32,6 +46,13 @@ public class EventUIManager : MonoBehaviour
     public void IniciarEvento(EventData evento)
     {
         eventManager.ExecutarEvento(evento);
+    }
+
+    public void AtualizarInformaçõesDoPlayer()
+    {
+        textSalasConcluidas.text = $"Completed rooms: {RunManager.Instance.Dados.combatesConcluidos}";
+        textEnergia.text = $"Energy: {RunManager.Instance.Dados.energy}";
+        textMoedas.text = $"Coins: {RunManager.Instance.Dados.coins}";
     }
 
     public void InstanciarCartasDeEventos()

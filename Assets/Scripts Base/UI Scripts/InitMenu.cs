@@ -9,7 +9,7 @@ public class InitMenu : MonoBehaviour
 
     public void CarregarCenaDeTeste()
     {
-        SceneManager.LoadScene("CombatScene");
+        SceneManager.LoadScene("EventScene");
     }
 
 
