@@ -16,7 +16,6 @@ public class ItemData : ScriptableObject
     public EfeitoItem efeitoItem;
     public GameObject efeitoVisual;
     public UnitStatus.StatsType atributo;
-    public float preço;
     public UnidadeAfetadas unidadeAfetadas;
 
 

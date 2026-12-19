@@ -9,6 +9,7 @@ using UnityEngine;
 public class BattleEventManager : MonoBehaviour
 {
     [SerializeField] public EventData eventoDeCombateTeste ;
+    [SerializeField] private StoreManager storeManager ;
 
     [Header("Catalogo de eventos")]
 
@@ -19,7 +20,10 @@ public class BattleEventManager : MonoBehaviour
     [SerializeField] private EventData loja;
 
 
-
+    private void Awake()
+    {
+        storeManager = GetComponent<StoreManager>();
+    }
 
     public void ExecutarEvento(EventData evento)
     {
