@@ -28,11 +28,7 @@ public class EventCard : MonoBehaviour
         if(eventoArmazenado != null)
         {
             eventManagerUI.IniciarEvento(eventoArmazenado);
-            if(eventoArmazenado.tipoDeEvento != EventEnum.Boss || eventoArmazenado.tipoDeEvento != EventEnum.CombatHard || 
-                eventoArmazenado.tipoDeEvento != EventEnum.CombatNormal || eventoArmazenado.tipoDeEvento != EventEnum.Store)
-            {
-                Destroy(gameObject);
-            }
+            
         }
         else
         {
@@ -46,6 +42,7 @@ public class EventCard : MonoBehaviour
     {
         if (evento == null) return;
         eventoArmazenado = evento;
+        evento.cartaAlocada = this;
 
         if (evento.tipoDeEvento == EventEnum.CombatNormal || evento.tipoDeEvento == EventEnum.CombatHard || evento.tipoDeEvento == EventEnum.Boss)
         {

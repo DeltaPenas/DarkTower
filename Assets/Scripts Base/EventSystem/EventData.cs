@@ -34,4 +34,6 @@ public class EventData : ScriptableObject
     [Header("Referencia caso seja combate")]
     public CombatData combat;
 
+    public EventCard cartaAlocada;
+
 }

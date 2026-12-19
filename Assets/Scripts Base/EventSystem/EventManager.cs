@@ -71,9 +71,16 @@ public class BattleEventManager : MonoBehaviour
         // Desconta a energia após executar o evento
         if (evento.tipoDeEvento != EventEnum.CombatNormal &&
             evento.tipoDeEvento != EventEnum.CombatHard &&
-            evento.tipoDeEvento != EventEnum.Boss)
+            evento.tipoDeEvento != EventEnum.Boss &&
+            evento.tipoDeEvento != EventEnum.Store) 
+            
         {
             RunManager.Instance.Dados.energy -= evento.custoEnergia;
+
+            if(evento.cartaAlocada != null)
+            {
+                Destroy(evento.cartaAlocada.gameObject);
+            }
         }
 
 
