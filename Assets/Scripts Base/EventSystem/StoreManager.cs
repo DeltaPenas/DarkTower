@@ -4,11 +4,26 @@ using UnityEngine;
 public class StoreManager : MonoBehaviour
 {
     [SerializeField] private BattleEventManager eventManager;
+    [SerializeField] public List<StoreItemData> itensCompraveis; 
+    [SerializeField] private int tamanhoDaLoja = 5;
+    [SerializeField] private StorageManagerUI storegeManagerUI;
 
 
     private void Awake()
     {
         eventManager = GetComponent<BattleEventManager>();
+        storegeManagerUI = FindAnyObjectByType<StorageManagerUI>();
+
+        foreach (StoreItemData item in GerarItensDaLoja())
+        {
+            Debug.Log(item.itemData.nome);
+        }
+        
+    }
+
+    public void ChamarLoja()
+    {
+        storegeManagerUI.ChamarLoja();
     }
 
 
@@ -26,17 +41,22 @@ public class StoreManager : MonoBehaviour
             case StoreItemEnum.Consumivel:
 
                 GetItem(storeItem);
+                RunManager.Instance.Dados.coins -= storeItem.preço;
+                storegeManagerUI.atualizarUI();
                 return;
 
             case StoreItemEnum.Amuleto:
 
                 GetAmuleto();
+                RunManager.Instance.Dados.coins -= storeItem.preço;
+                storegeManagerUI.atualizarUI();
 
                 return;
         }
 
-        RunManager.Instance.Dados.coins -= storeItem.preço;
-   
+        
+
+
 
     }
 
@@ -44,10 +64,23 @@ public class StoreManager : MonoBehaviour
     public List<StoreItemData> GerarItensDaLoja()
     {
         List<StoreItemData> itens = new();
+        int i = 1;
 
+        //usei o while pra garantir que todos os itens não venham repetidos, junto com o continue.
+        //ou seja, esse while roda mais que o tamanho da lista de itens Compraveis.
+        while(i <= tamanhoDaLoja)
+        {
+            int index = UnityEngine.Random.Range(0, itensCompraveis.Count);
 
+            if (itens.Contains(itensCompraveis[index])) continue;
+
+            itens.Add(itensCompraveis[index]);
+
+            i++;
+        }
+
+        
         return itens;
-
 
     }
 

@@ -56,7 +56,7 @@ public class BattleEventManager : MonoBehaviour
                 break;
             case EventEnum.Store:
 
-                ChamarEventoLoja(evento);
+                ChamarEventoLoja();
                 break;
             case EventEnum.CombatNormal:
 
@@ -169,8 +169,8 @@ public class BattleEventManager : MonoBehaviour
         int randomIndex = UnityEngine.Random.Range(0, eventData.item.Count);
         RunManager.Instance.Dados.inventarioSalvo.Add(eventData.item[randomIndex]);
     }
-    private void ChamarEventoLoja(EventData eventData) {
-        
+    private void ChamarEventoLoja() {
+        storeManager.ChamarLoja();
     }
     private void ChamarEventoCombateNormal(EventData eventData) {
 

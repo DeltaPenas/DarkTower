@@ -7,6 +7,7 @@ public class EventUIManager : MonoBehaviour
     [Header("Referencias dos eventos")]
 
     public GameObject CartaDeEventoPreb;
+    public GameObject referenciaDeSpawn;
     public int quantidadeDeEventos = 5;
     private BattleEventManager eventManager;
 
@@ -14,10 +15,6 @@ public class EventUIManager : MonoBehaviour
     public TextMeshProUGUI textSalasConcluidas;
     public TextMeshProUGUI textEnergia;
     public TextMeshProUGUI textMoedas;
-
-
-
-
 
 
 
@@ -32,7 +29,7 @@ public class EventUIManager : MonoBehaviour
 
         foreach (EventData evento in eventos)
         {
-            GameObject card = Instantiate(CartaDeEventoPreb, transform);
+            GameObject card = Instantiate(CartaDeEventoPreb, referenciaDeSpawn.transform);
 
             EventCard newEventCard = card.GetComponent<EventCard>();
             newEventCard.ConfigurarCarta(evento);

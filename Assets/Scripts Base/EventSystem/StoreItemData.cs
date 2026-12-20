@@ -13,4 +13,7 @@ public class StoreItemData : ScriptableObject
     [Header("Referencia")]
     public ItemData itemData;
 
+    [Header("Carta Alocada")]
+    public StoreCard cartaAlocada;
+
 }
