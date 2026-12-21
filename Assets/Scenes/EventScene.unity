@@ -1078,7 +1078,7 @@ MonoBehaviour:
   - {fileID: 11400000, guid: a9e8ecc538a6d204d811c5d351fc5ce8, type: 2}
   - {fileID: 11400000, guid: a81bccec691531b47a448bc92dadbd1b, type: 2}
   tamanhoDaLoja: 5
-  storegeManagerUI: {fileID: 0}
+  storegeManagerUI: {fileID: 745854678}
 --- !u!1 &1637336395
 GameObject:
   m_ObjectHideFlags: 0
