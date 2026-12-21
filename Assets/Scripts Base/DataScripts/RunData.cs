@@ -15,9 +15,11 @@ public class RunData
     public List<EventBuff> eventBuffs = new();
     public CombatData combateAtual;
     public int combatesConcluidos;
+    public Inventario Inventario { get; private set; }
 
     public RunData()
     {
+        Inventario = new Inventario();
         equipeInicializada = false;
         qtdInimigos = 1;
         

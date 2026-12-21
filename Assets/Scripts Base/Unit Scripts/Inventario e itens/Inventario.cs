@@ -13,7 +13,10 @@ public class Inventario
         if(existente != null)
         {
             existente.Quantidade += quantidade;
-            existente.itemFrame.qtd.text = existente.Quantidade.ToString();
+            if(existente.itemFrame != null)
+            {
+                existente.itemFrame.qtd.text = existente.Quantidade.ToString();
+            }
             return;
         }
 

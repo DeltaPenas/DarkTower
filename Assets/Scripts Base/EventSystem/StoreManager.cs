@@ -43,12 +43,14 @@ public class StoreManager : MonoBehaviour
                 GetItem(storeItem);
                 RunManager.Instance.Dados.coins -= storeItem.preço;
                 storegeManagerUI.atualizarUI();
+                Destroy(storeItem.cartaAlocada.gameObject);
                 return;
 
             case StoreItemEnum.Amuleto:
 
                 GetAmuleto();
                 RunManager.Instance.Dados.coins -= storeItem.preço;
+                Destroy(storeItem.cartaAlocada.gameObject);
                 storegeManagerUI.atualizarUI();
 
                 return;
@@ -68,6 +70,7 @@ public class StoreManager : MonoBehaviour
 
         //usei o while pra garantir que todos os itens não venham repetidos, junto com o continue.
         //ou seja, esse while roda mais que o tamanho da lista de itens Compraveis.
+
         while(i <= tamanhoDaLoja)
         {
             int index = UnityEngine.Random.Range(0, itensCompraveis.Count);
@@ -87,7 +90,8 @@ public class StoreManager : MonoBehaviour
 
     private void GetItem(StoreItemData newItem)
     {
-        RunManager.Instance.Dados.inventarioSalvo.Add(newItem.itemData);
+        //RunManager.Instance.Dados.inventarioSalvo.Add(newItem.itemData);
+        RunManager.Instance.Dados.Inventario.Adicionar(newItem.itemData, 1);
 
     }
     private void GetAmuleto()

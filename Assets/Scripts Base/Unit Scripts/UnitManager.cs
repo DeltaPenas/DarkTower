@@ -20,14 +20,14 @@ public class UnitManager : MonoBehaviour
     private List<Tile> tilesDestacadas = new();
     public List<GameObject> prefabEfeitos;
     public bool unidadeEmMovimento;
-    public Inventario Inventario { get; private set; }
+    //public Inventario Inventario { get; private set; }
     public InventarioController inventarioController;
 
 
 
     private void Awake()
     {
-        Inventario = new Inventario();
+        //Inventario = new Inventario();
 
         itemResolver = GetComponent<ItemResolver>();
         attackExecutor = GetComponent<AttackExecutor>();
@@ -38,27 +38,7 @@ public class UnitManager : MonoBehaviour
     }
     private void Start()
     {
-        CarregarInventario();
-    }
-
-
- 
-    public void CarregarInventario()
-    {
-        foreach (ItemData data in RunManager.Instance.Dados.inventarioSalvo)
-        {
-            Inventario.Adicionar(data, 1);
-            
-
-        }
-
-        foreach (Item i in Inventario.itens)
-        {
-           Debug.Log($"Item: {i.Data.nome}, Quantidade: {i.Quantidade}"); 
-        }
-
         inventarioController.InicializarItensDoInventario();
-        
     }
 
     public void MostrarInformações(Unidade unidade)
@@ -337,7 +317,7 @@ public void ClicarTile(Tile tile)
 
     private void AdicionarItem(ItemData itemData)
     {
-        Inventario.Adicionar(itemData, 1);
+        RunManager.Instance.Dados.Inventario.Adicionar(itemData, 1);
     }
 
     public void ValidarAcoes(Unidade unidade)
