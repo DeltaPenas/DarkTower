@@ -23,6 +23,11 @@ public class StoreManager : MonoBehaviour
 
     public void ChamarLoja()
     {
+        if(storegeManagerUI == null)
+        {
+            storegeManagerUI = FindAnyObjectByType<StorageManagerUI>();
+            storegeManagerUI.ChamarLoja();
+        }
         storegeManagerUI.ChamarLoja();
     }
 
