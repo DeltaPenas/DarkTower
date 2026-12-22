@@ -9,4 +9,5 @@ public enum EventEnum
     CombatNormal,
     CombatHard,
     Boss,
+    Rescue
 }

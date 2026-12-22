@@ -314,11 +314,7 @@ public void ClicarTile(Tile tile)
         ModoAtual = ModoSelecao.Nenhum;
 
     }
-
-    private void AdicionarItem(ItemData itemData)
-    {
-        RunManager.Instance.Dados.Inventario.Adicionar(itemData, 1);
-    }
+   
 
     public void ValidarAcoes(Unidade unidade)
     {

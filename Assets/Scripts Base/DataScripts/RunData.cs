@@ -1,4 +1,4 @@
-using UnityEngine;
+
 using System;
 using System.Collections.Generic;
 
@@ -24,4 +24,5 @@ public class RunData
         qtdInimigos = 1;
         
     }
+    
 }

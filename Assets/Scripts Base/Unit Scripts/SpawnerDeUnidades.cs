@@ -1,6 +1,4 @@
 using System.Collections.Generic;
-using Unity.Collections;
-using UnityEditor.Purchasing;
 using UnityEngine;
 
 public class SpawnerDeUnidades : MonoBehaviour

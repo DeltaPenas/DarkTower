@@ -35,6 +35,15 @@ public class InventarioController : MonoBehaviour
         Debug.Log("Inicializando inventario");
         foreach(Item item in RunManager.Instance.Dados.Inventario.itens)
         {
+            if (item.Quantidade <= 0) continue;
+
+
+
+
+
+
+
+
             GameObject itemFrame = Instantiate(prefabItemFrame, painelDeItens.transform);
             itemFrame.GetComponent<ItemFrame>().InicializarItemFrame(item);
         

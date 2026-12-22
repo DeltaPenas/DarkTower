@@ -11,7 +11,10 @@ public class InitMenu : MonoBehaviour
     {
         SceneManager.LoadScene("EventScene");
     }
-
+    public void SairDoJogo()
+    {
+        Application.Quit();
+    }
 
 
 

@@ -50,4 +50,8 @@ public class RunManager : MonoBehaviour
     {
         Dados = null;
     }
+    public void SairDoJogo()
+    {
+        Application.Quit();
+    }
 }

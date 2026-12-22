@@ -6,6 +6,7 @@ public class ResultMenu : MonoBehaviour
 
     [SerializeField] GameObject telaVitoria;
     [SerializeField] GameObject telaDerrota;
+    [SerializeField] GameObject telaDeConclusão;
 
     public void ChamarResultado(Team time)
     {
@@ -27,8 +28,14 @@ public class ResultMenu : MonoBehaviour
 
     private void ConfigurarTelaVitoria()
     {
-        telaVitoria.SetActive(true);
-        
+        if (RunManager.Instance.Dados.combatesConcluidos > 5)
+        {
+            telaDeConclusão.SetActive(true);
+        }
+        else
+        {
+            telaVitoria.SetActive(true);
+        }    
     }
 
     private void ConfigurarTelaDerrota()
@@ -50,8 +57,10 @@ public class ResultMenu : MonoBehaviour
     public void ReiniciarRun()
     {
         RunManager.Instance.EncerrarPartida();
-        SceneManager.LoadScene(SceneManager.GetActiveScene().buildIndex);
+        SceneManager.LoadScene("EventScene");
     }
+
+
 
     
 

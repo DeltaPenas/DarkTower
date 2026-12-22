@@ -1,10 +1,8 @@
 using System.Collections;
 using System.Collections.Generic;
-using Unity.Android.Gradle.Manifest;
 using UnityEngine;
 using System;
-using Unity.VisualScripting;
-using UnityEditor.PackageManager;
+
 
 public class Unidade : MonoBehaviour
 {
