@@ -60,7 +60,10 @@ public class ResultMenu : MonoBehaviour
         SceneManager.LoadScene("EventScene");
     }
 
-
+    public void FecharJogo()
+    {
+        Application.Quit(); 
+    }
 
     
 

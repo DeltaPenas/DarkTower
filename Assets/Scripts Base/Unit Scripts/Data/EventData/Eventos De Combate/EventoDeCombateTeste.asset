@@ -12,9 +12,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: e98c9b9a141b25b4290e9ef76896b53e, type: 3}
   m_Name: EventoDeCombateTeste
   m_EditorClassIdentifier: Assembly-CSharp::EventData
-  nomeDoEvento: Evento Combate Normal
+  nomeDoEvento: Slimes everywhere
   tipoDeEvento: 6
-  "descri\xE7\xE3oDoEvento": Evento Combate Teste
+  "descri\xE7\xE3oDoEvento": It's not edible
   icone: {fileID: 7677187071492219460, guid: 9b6ee9008fd1bbc4888f989675860ee3, type: 3}
   raridade: 0
   custoEnergia: 0
@@ -27,3 +27,4 @@ MonoBehaviour:
   tipoModificadorBuff: 0
   valorBuff: 0
   combat: {fileID: 11400000, guid: 4cac2ce8e1797a4419c0c73fc246e2c8, type: 2}
+  cartaAlocada: {fileID: 0}

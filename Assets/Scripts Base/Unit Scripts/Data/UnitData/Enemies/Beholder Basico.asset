@@ -1,0 +1,37 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 371ef7b485eb01e45b3061a5b5e71440, type: 3}
+  m_Name: Beholder Basico
+  m_EditorClassIdentifier: Assembly-CSharp::UnitData
+  nome: Beholder
+  icone: {fileID: 7127730936360879238, guid: e2464513066ec3d41a2b404dd0dfa0cb, type: 3}
+  retrato: {fileID: 7127730936360879238, guid: e2464513066ec3d41a2b404dd0dfa0cb, type: 3}
+  prefab: {fileID: 5495979134332416713, guid: 6977e30ce2da67f45814a69d6521378d, type: 3}
+  classe: 0
+  Team: 1
+  statusBase:
+    vida: 15
+    ataque: 2
+    movimento: 4
+    agilidade: 1
+    mana: 999
+    defesa: 0.2
+  ataques:
+  - {fileID: 11400000, guid: 2723bf1cdd0df66439d5cf98fce132f0, type: 2}
+  afinidade:
+  - {fileID: 11400000, guid: aeefac3ef2733f44abefe9da4e2bf154, type: 2}
+  fraquezas:
+  - {fileID: 11400000, guid: 5c94826487142ab47b97d8e9a09392e9, type: 2}
+  resistencias:
+  - {fileID: 11400000, guid: 03df307c3c996f647b11b8a419e0b79c, type: 2}
+  imunidades:
+  - {fileID: 11400000, guid: aeefac3ef2733f44abefe9da4e2bf154, type: 2}

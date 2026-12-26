@@ -23,7 +23,7 @@ MonoBehaviour:
   multiplicadorDeDano: 0.8
   finalizaTurno: 1
   custoMana: 1
-  velocidadeVisual: 3
+  velocidadeVisual: 4
   condicao: {fileID: 11400000, guid: 027b5829c043dea439b8f2b681f5e39e, type: 2}
   "chanceDeCondi\xE7\xE3o": 0.6
   "duracaoDaCondi\xE7\xE3o": 3

@@ -26,6 +26,12 @@ public class InventarioController : MonoBehaviour
     }
     public void UsarItemNaUnidadeSelecionada()
     {
+        if(itemSelecionado == null)
+        {
+            Debug.Log("Nenhum item selecionado");
+            return;
+        }
+
         unitManager.UsarItem(itemSelecionado);
     }
 
@@ -36,12 +42,6 @@ public class InventarioController : MonoBehaviour
         foreach(Item item in RunManager.Instance.Dados.Inventario.itens)
         {
             if (item.Quantidade <= 0) continue;
-
-
-
-
-
-
 
 
             GameObject itemFrame = Instantiate(prefabItemFrame, painelDeItens.transform);

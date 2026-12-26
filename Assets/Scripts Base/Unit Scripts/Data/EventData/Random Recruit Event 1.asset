@@ -21,6 +21,8 @@ MonoBehaviour:
   energiaRecebida: 0
   unidades:
   - {fileID: 11400000, guid: a61d3cad212946944874c0e024b69aed, type: 2}
+  - {fileID: 11400000, guid: eaec0a0b2aa8e0e4281944b703024214, type: 2}
+  - {fileID: 11400000, guid: c61976bc50757974da028942ba8fcbe5, type: 2}
   item: []
   nomeBuff: 
   atributoBuff: 0
@@ -28,3 +30,4 @@ MonoBehaviour:
   tipoModificadorBuff: 0
   valorBuff: 0
   combat: {fileID: 0}
+  cartaAlocada: {fileID: 0}

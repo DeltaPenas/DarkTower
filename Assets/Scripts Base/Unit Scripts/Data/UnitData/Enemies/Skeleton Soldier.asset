@@ -10,31 +10,29 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 371ef7b485eb01e45b3061a5b5e71440, type: 3}
-  m_Name: Dog Guard Ally
+  m_Name: Skeleton Soldier
   m_EditorClassIdentifier: Assembly-CSharp::UnitData
-  nome: The Guard
-  icone: {fileID: -1510168445028712422, guid: fa0fe19ee561e8841825d8c0a1bc6ac6, type: 3}
-  retrato: {fileID: -3874676691083721698, guid: b9995071da3a81942b7a51ad8ad65276, type: 3}
-  prefab: {fileID: 8447236105561348024, guid: 8ed68fd7102886f41958c94a90260fae, type: 3}
+  nome: Skeleton Soldier
+  icone: {fileID: 2872087666550449102, guid: 53baf4c84b8470c46add9566eb8d7016, type: 3}
+  retrato: {fileID: 2872087666550449102, guid: 53baf4c84b8470c46add9566eb8d7016, type: 3}
+  prefab: {fileID: 2178867488166790750, guid: f94273ab63bf0084a850d7019eddd9c2, type: 3}
   classe: 2
-  Team: 0
+  Team: 1
   statusBase:
-    vida: 8
-    ataque: 1.5
-    movimento: 3
-    agilidade: 2
-    mana: 25
-    defesa: 0.2
+    vida: 6
+    ataque: 1.2
+    movimento: 2
+    agilidade: 1
+    mana: 10
+    defesa: 0
   ataques:
   - {fileID: 11400000, guid: a46458f51d17482458a9f9bb843f06dd, type: 2}
-  - {fileID: 11400000, guid: 9e1465986c9fad543b83ec2b89901340, type: 2}
-  - {fileID: 11400000, guid: 980ef26cb37bef24fa34e9930410b210, type: 2}
-  - {fileID: 11400000, guid: 3b9ef8f9dac4e2d43aa3bd3567465a8a, type: 2}
+  - {fileID: 11400000, guid: c2a16e5a97a7b804d966a5162366836d, type: 2}
   afinidade:
   - {fileID: 11400000, guid: 03df307c3c996f647b11b8a419e0b79c, type: 2}
   fraquezas:
   - {fileID: 11400000, guid: 5c94826487142ab47b97d8e9a09392e9, type: 2}
-  - {fileID: 11400000, guid: aeefac3ef2733f44abefe9da4e2bf154, type: 2}
   resistencias:
   - {fileID: 11400000, guid: 03df307c3c996f647b11b8a419e0b79c, type: 2}
-  imunidades: []
+  imunidades:
+  - {fileID: 0}

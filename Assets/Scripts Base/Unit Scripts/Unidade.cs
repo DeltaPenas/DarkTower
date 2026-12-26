@@ -230,6 +230,9 @@ public class Unidade : MonoBehaviour
         if (EstaMorta)
             return;
 
+        if (indicadorSelecao != null) indicadorSelecao.SetActive(false);
+
+
         EstaMorta = true;
         SetEstado(EstadoUnidade.Morta);
         OnMorreu?.Invoke(this);

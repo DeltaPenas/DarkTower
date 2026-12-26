@@ -15,13 +15,19 @@ public class UnitInitiativeUI : MonoBehaviour
     private void Start()
     {
         initiativeManager = FindAnyObjectByType<InitiativeManager>();
+
         initiativeManager.OnTurnoIniciado += DestacarUnidade;
+    }
+
+    private void OnDestroy()
+    {
+        if (initiativeManager != null)
+            initiativeManager.OnTurnoIniciado -= DestacarUnidade;
     }
 
     public void InicializarListaDaIniciativa(List<Unidade> listaDeUnidades)
     {
         
-        Debug.Log("INICIALIZANDO ICONES");
         foreach (Unidade unidade in listaDeUnidades)
         {
             GameObject iconeObj = Instantiate(icone, transform);
@@ -34,22 +40,16 @@ public class UnitInitiativeUI : MonoBehaviour
 
         }
 
-       DestacarUnidade(listaDeUnidades[0]);
+       //DestacarUnidade(listaDeUnidades[0]);
     }
-    private void DestacarUnidade(Unidade unidade)
+    public void DestacarUnidade(Unidade unidadeAtual)
     {
-        foreach(UnitInitiativeIcon icon in icones)
+        foreach (UnitInitiativeIcon icon in icones)
         {
-            if (icon == null) continue;
-
-            if (icon.Unidade == unidade)
-            {
+            if (icon.Unidade == unidadeAtual)
                 icon.Destacar();
-            }
             else
-            {
                 icon.RemoverDestaque();
-            }
         }
     }
 
@@ -64,11 +64,5 @@ public class UnitInitiativeUI : MonoBehaviour
         icones.Clear();
     }
 
-
-    private void OnDestroy()
-    {
-        if (initiativeManager != null)
-            initiativeManager.OnTurnoIniciado -= DestacarUnidade;
-    }
 
 }

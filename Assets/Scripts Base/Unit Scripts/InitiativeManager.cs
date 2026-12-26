@@ -85,10 +85,13 @@ public class InitiativeManager : MonoBehaviour
 
             if (!unidade.EstaMorta)
             {
-                OnTurnoIniciado?.Invoke(unidade);
+                //OnTurnoIniciado?.Invoke(unidade);
+
                 return unidade;
             }
         }
+
+
     }
 
     public void NovaRodada()
@@ -97,9 +100,9 @@ public class InitiativeManager : MonoBehaviour
     }
 
     public void DispararInicioTurno(Unidade unidade)
-{
-    OnTurnoIniciado?.Invoke(unidade);
-}
+    {
+        OnTurnoIniciado?.Invoke(unidade);
+    }
     
 
 

@@ -12,7 +12,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a022b1182188e20429b876a6d0bb21b8, type: 3}
   m_Name: Test Combat Normal
   m_EditorClassIdentifier: Assembly-CSharp::CombatData
-  nome: Test Combat Normal
+  nome: 'Slimes everywhere '
   inimigos:
   - {fileID: 11400000, guid: f9183ab87ff823645af9301d85d7fe64, type: 2}
   quantidadeMinima: 1

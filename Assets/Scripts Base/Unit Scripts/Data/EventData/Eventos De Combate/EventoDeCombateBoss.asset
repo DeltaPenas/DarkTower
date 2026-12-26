@@ -12,9 +12,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: e98c9b9a141b25b4290e9ef76896b53e, type: 3}
   m_Name: EventoDeCombateBoss
   m_EditorClassIdentifier: Assembly-CSharp::EventData
-  nomeDoEvento: Evento Combate Boss
+  nomeDoEvento: The Beholder
   tipoDeEvento: 8
-  "descri\xE7\xE3oDoEvento": Evento Combate Teste
+  "descri\xE7\xE3oDoEvento": defeat the beholder
   icone: {fileID: 21300000, guid: 3c64873ccbcadfe40a694911c3e1df2a, type: 3}
   raridade: 0
   custoEnergia: 0

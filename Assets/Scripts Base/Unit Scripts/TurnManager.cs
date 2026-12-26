@@ -15,6 +15,9 @@ public class TurnManager : MonoBehaviour
     public List<Unidade> unidadesInimigos = new();
     public Unidade unidadeAtual {get; private set;}
     public EstadoDoCombate estadoAtual;
+    private int turnoAtualId;
+    private bool turnoFinalizado;
+
 
     public void Awake()
     {
@@ -66,21 +69,30 @@ public class TurnManager : MonoBehaviour
     }
 
 
+
     private void UnidadeMorreu(Unidade unidade)
     {
-        
         Debug.Log($"A unidade {unidade.unitData.nome} morreu!");
-        if (unidade == unidadeAtual)
-        {
-            StopAllCoroutines();
-            FinalizarTurnoDaUnidade();
-        }
-        if(unidade.unitData.Team == Team.Inimigos)
-        {
+
+        if (unidade.indicadorSelecao != null)
+            unidade.indicadorSelecao.SetActive(false);
+
+        if (unidade.unitData.Team == Team.Inimigos)
             RunManager.Instance.Dados.inimigosDerrotados++;
-        }
 
         VerificarFimDeJogo();
+
+        if (unidade == unidadeAtual)
+        {
+            if (estadoAtual == EstadoDoCombate.Finished)
+                return;
+
+            int idTurno = turnoAtualId;
+
+            StopAllCoroutines();
+
+            FinalizarTurnoDaUnidade(idTurno);
+        }
     }
 
     public void IniciarCombate()
@@ -90,8 +102,6 @@ public class TurnManager : MonoBehaviour
         
         todasUnidades.AddRange(unidadesPlayer);
         todasUnidades.AddRange(unidadesInimigos);
-
-        initiativeManager.ConstruirFila(todasUnidades);
 
         if (todasUnidades.Count <= 0)
         {
@@ -107,60 +117,64 @@ public class TurnManager : MonoBehaviour
 
     }
 
-    private void IniciarTurno(Unidade unidade)
+    public void IniciarTurno(Unidade unidade)
     {
-        
+        turnoAtualId++;
+        Debug.Log($"Turno: {turnoAtualId}");
+        turnoFinalizado = false;
+
+
+        if (unidade == null || unidade.EstaMorta)
+        {
+            FinalizarTurnoDaUnidade(turnoAtualId);
+            return;
+        }
+
         unidadeAtual = unidade;
-
-        if (unidade == null)
-        {
-            VerificarFimDeJogo();
-            return;
-        }
-
-        if (unidade.EstaMorta)
-        {
-  
-            FinalizarTurnoDaUnidade();
-            return;
-        }
 
         unidade.NovoTurno();
 
-        if (unidade.EstaMorta || unidade == null)
+        
+        initiativeManager.DispararInicioTurno(unidade);
+
+        if (unidade.EstaMorta)
         {
-            FinalizarTurnoDaUnidade();
+            FinalizarTurnoDaUnidade(turnoAtualId);
             return;
         }
 
-
         if (unidade.unitData.Team == Team.Player)
         {
-
-
             unitManager.LimparSelecao();
             unitManager.Selecionar(unidade);
-
         }
         else
-        { 
+        {
+            unitManager.LimparSelecao();
             StartCoroutine(ExecutarTurnoInimigo(unidade));
         }
     }
 
 
-
-    private void FinalizarTurnoDaUnidade()
+    private void FinalizarTurnoDaUnidade(int idTurno)
     {
-        if (unidadeAtual == null) {
+        if (idTurno != turnoAtualId || turnoFinalizado)
+            return;
+
+        if (estadoAtual == EstadoDoCombate.Finished)
+            return;
+
+        turnoFinalizado = true;
+
+        if (unidadeAtual == null)
+        {
             Debug.Log("Unidade com turno a ser finalizado está nulo");
             return;
-        } 
+        }
+
         unidadeAtual.SetEstado(EstadoUnidade.FinalizouTurno);
-       
 
         Unidade proxima = initiativeManager.ProximaUnidade();
-
 
         if (proxima == null)
         {
@@ -169,15 +183,11 @@ public class TurnManager : MonoBehaviour
         }
 
         IniciarTurno(proxima);
-
-
-
     }
-    
+
     public void VerificarFimDoTurno()
     {
-        FinalizarTurnoDaUnidade();
-
+        FinalizarTurnoDaUnidade(turnoAtualId);
     }
 
     public void VerificarFimDeJogo()
@@ -209,40 +219,45 @@ public class TurnManager : MonoBehaviour
 
     private IEnumerator ExecutarTurnoInimigo(Unidade unidade)
     {
+        int idTurno = turnoAtualId;
+
         if (unidade == null || unidade.EstaMorta)
         {
-            FinalizarTurnoDaUnidade();
+            FinalizarTurnoDaUnidade(idTurno);
             yield break;
         }
 
-
         EnemyIA ia = unidade.GetComponent<EnemyIA>();
 
-        if (ia != null)
+        if (ia == null)
         {
-            yield return new WaitForSeconds(0.5f);
-
-
-
-            if (unidade != null)
-            {
-                unidade.indicadorSelecao.SetActive(true);
-            }
-            else {
-                FinalizarTurnoDaUnidade();
-                yield break;
-            }
-
-            yield return new WaitForSeconds(1f);
-
-            yield return ia.ExecutarTurno();
-
-            yield return new WaitForSeconds(0.5f);
-
-            unidade.indicadorSelecao.SetActive(false);
+            FinalizarTurnoDaUnidade(idTurno);
+            yield break;
         }
 
-        FinalizarTurnoDaUnidade();
+        yield return new WaitForSeconds(0.5f);
+
+        
+        if (idTurno != turnoAtualId || unidade == null || unidade.EstaMorta)
+            yield break;
+
+        if (unidade.indicadorSelecao != null)
+            unidade.indicadorSelecao.SetActive(true);
+
+        yield return new WaitForSeconds(1f);
+
+        if (idTurno != turnoAtualId || unidade == null || unidade.EstaMorta)
+            yield break;
+
+        yield return ia.ExecutarTurno();
+
+        if (idTurno != turnoAtualId)
+            yield break;
+
+        if (unidade != null && unidade.indicadorSelecao != null)
+            unidade.indicadorSelecao.SetActive(false);
+
+        FinalizarTurnoDaUnidade(idTurno);
     }
 
     public bool UnidadeValida(Unidade unidade)

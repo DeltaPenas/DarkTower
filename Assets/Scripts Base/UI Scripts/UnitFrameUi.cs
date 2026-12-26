@@ -54,11 +54,12 @@ public class UnitFrameUi : MonoBehaviour
     }
     public void AtualizarTextoVidas(Unidade unidade)
     {
-       textoVida.text = $"HP {unidade.vidaUnidade.vidaAtual}/{unidade.vidaUnidade.vidaMaxima}"; 
+        textoVida.text = $"HP {unidade.vidaUnidade.vidaAtual.ToString("F1")}/{unidade.vidaUnidade.vidaMaxima.ToString("F1")}";
     }
+
     public void AtualizarTextoMana(Unidade unidade)
     {
-       textoMana.text = $"MP {(int)unidade.recursosUnidade.manaAtual}/{(int)unidade.recursosUnidade.manaMaxima}"; 
+        textoMana.text = $"MP {unidade.recursosUnidade.manaAtual.ToString("F1")}/{unidade.recursosUnidade.manaMaxima.ToString("F1")}";
     }
 
 
