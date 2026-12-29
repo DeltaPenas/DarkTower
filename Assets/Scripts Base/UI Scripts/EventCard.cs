@@ -60,7 +60,7 @@ public class EventCard : MonoBehaviour
             iconeEvento.sprite = evento.icone;
             tituloEvento.text = evento.nomeDoEvento;
             descriçaoEvento.text = evento.descriçãoDoEvento;
-            energyEvento.text = "";
+            energyEvento.text = "Enter";
         }
         else
         {

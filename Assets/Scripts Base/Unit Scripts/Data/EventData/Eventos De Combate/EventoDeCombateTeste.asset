@@ -15,7 +15,7 @@ MonoBehaviour:
   nomeDoEvento: Slimes everywhere
   tipoDeEvento: 6
   "descri\xE7\xE3oDoEvento": It's not edible
-  icone: {fileID: 7677187071492219460, guid: 9b6ee9008fd1bbc4888f989675860ee3, type: 3}
+  icone: {fileID: 21300000, guid: c48010898e696814bb0354db4eb12feb, type: 3}
   raridade: 0
   custoEnergia: 0
   energiaRecebida: 0

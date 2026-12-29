@@ -15,7 +15,7 @@ MonoBehaviour:
   nomeDoEvento: Blessing of Speed I
   tipoDeEvento: 2
   "descri\xE7\xE3oDoEvento": A force fills your party (+0.5 Speed)
-  icone: {fileID: 21300000, guid: 19ec0099b89d9f943aacf8cb0f4bbe31, type: 3}
+  icone: {fileID: 21300000, guid: 759cfed5a3a8ea847ad9ac9ed60c3645, type: 3}
   raridade: 1
   custoEnergia: 5
   energiaRecebida: 0
@@ -27,3 +27,4 @@ MonoBehaviour:
   tipoModificadorBuff: 0
   valorBuff: 0.5
   combat: {fileID: 0}
+  cartaAlocada: {fileID: 0}

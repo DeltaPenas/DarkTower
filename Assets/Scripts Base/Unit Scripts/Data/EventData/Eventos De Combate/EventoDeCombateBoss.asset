@@ -15,7 +15,7 @@ MonoBehaviour:
   nomeDoEvento: The Beholder
   tipoDeEvento: 8
   "descri\xE7\xE3oDoEvento": defeat the beholder
-  icone: {fileID: 21300000, guid: 3c64873ccbcadfe40a694911c3e1df2a, type: 3}
+  icone: {fileID: 21300000, guid: e1ae0c776ea2ba24a85c86d22a648756, type: 3}
   raridade: 0
   custoEnergia: 0
   energiaRecebida: 0

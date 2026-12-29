@@ -12,10 +12,10 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: e98c9b9a141b25b4290e9ef76896b53e, type: 3}
   m_Name: Evento Loja
   m_EditorClassIdentifier: Assembly-CSharp::EventData
-  nomeDoEvento: Evento Loja
+  nomeDoEvento: Strange Store
   tipoDeEvento: 5
-  "descri\xE7\xE3oDoEvento": Loja
-  icone: {fileID: 1097999802068918302, guid: bba94cf7a41cdc945b5a8642b33e7a72, type: 3}
+  "descri\xE7\xE3oDoEvento": Why would there be a shop here?
+  icone: {fileID: 21300000, guid: 69306f4b94812534f921373f9f003568, type: 3}
   raridade: 0
   custoEnergia: 0
   energiaRecebida: 0
@@ -27,3 +27,4 @@ MonoBehaviour:
   tipoModificadorBuff: 0
   valorBuff: 0
   combat: {fileID: 0}
+  cartaAlocada: {fileID: 0}

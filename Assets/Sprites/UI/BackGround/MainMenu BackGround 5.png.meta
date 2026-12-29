@@ -1,0 +1,1144 @@
+fileFormatVersion: 2
+guid: e66a88c9b5d278449b37b61286b17259
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 2957460643312378590
+    second: MainMenu BackGround 5_0
+  - first:
+      213: -380581109027854782
+    second: MainMenu BackGround 5_1
+  - first:
+      213: 7173988387267507973
+    second: MainMenu BackGround 5_2
+  - first:
+      213: 8799771482999637405
+    second: MainMenu BackGround 5_3
+  - first:
+      213: 6908325935755425558
+    second: MainMenu BackGround 5_4
+  - first:
+      213: 6485674152078846463
+    second: MainMenu BackGround 5_5
+  - first:
+      213: -3370564664996605051
+    second: MainMenu BackGround 5_6
+  - first:
+      213: 4209515808179507442
+    second: MainMenu BackGround 5_7
+  - first:
+      213: 4367777121161154317
+    second: MainMenu BackGround 5_8
+  - first:
+      213: -5758374309965099498
+    second: MainMenu BackGround 5_9
+  - first:
+      213: -3660004593318259458
+    second: MainMenu BackGround 5_10
+  - first:
+      213: 7824002362495779991
+    second: MainMenu BackGround 5_11
+  - first:
+      213: 8207609679234014531
+    second: MainMenu BackGround 5_12
+  - first:
+      213: -2176202071664873951
+    second: MainMenu BackGround 5_13
+  - first:
+      213: -405226129482990116
+    second: MainMenu BackGround 5_14
+  - first:
+      213: 5578381730072594146
+    second: MainMenu BackGround 5_15
+  - first:
+      213: -4633852643337995953
+    second: MainMenu BackGround 5_16
+  - first:
+      213: 4460902093346868214
+    second: MainMenu BackGround 5_17
+  - first:
+      213: 5650554332273790855
+    second: MainMenu BackGround 5_18
+  - first:
+      213: 711843077997764778
+    second: MainMenu BackGround 5_19
+  - first:
+      213: 2198114374582696418
+    second: MainMenu BackGround 5_20
+  - first:
+      213: 3003994208934902512
+    second: MainMenu BackGround 5_21
+  - first:
+      213: -403883022673688244
+    second: MainMenu BackGround 5_22
+  - first:
+      213: 7566694288989624082
+    second: MainMenu BackGround 5_23
+  - first:
+      213: -4906657560444148005
+    second: MainMenu BackGround 5_24
+  - first:
+      213: -4118602533904247330
+    second: MainMenu BackGround 5_25
+  - first:
+      213: -7051711873769513295
+    second: MainMenu BackGround 5_26
+  - first:
+      213: 7078128923593020785
+    second: MainMenu BackGround 5_27
+  - first:
+      213: 8762217293574090195
+    second: MainMenu BackGround 5_28
+  - first:
+      213: -5752305736758727804
+    second: MainMenu BackGround 5_29
+  - first:
+      213: -4404676722190789828
+    second: MainMenu BackGround 5_30
+  - first:
+      213: -4575138506239138205
+    second: MainMenu BackGround 5_31
+  - first:
+      213: 2286282651970480633
+    second: MainMenu BackGround 5_32
+  - first:
+      213: -6681750202853447121
+    second: MainMenu BackGround 5_33
+  - first:
+      213: -5543460179169736514
+    second: MainMenu BackGround 5_34
+  - first:
+      213: -5204013535068875036
+    second: MainMenu BackGround 5_35
+  - first:
+      213: -3410247142058369517
+    second: MainMenu BackGround 5_36
+  - first:
+      213: -8396597532242675317
+    second: MainMenu BackGround 5_37
+  - first:
+      213: 8680350568792266184
+    second: MainMenu BackGround 5_38
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: MainMenu BackGround 5_0
+      rect:
+        serializedVersion: 2
+        x: 143
+        y: 463
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed225d929c20b0920800000000000000
+      internalID: 2957460643312378590
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MainMenu BackGround 5_1
+      rect:
+        serializedVersion: 2
+        x: 259
+        y: 475
+        width: 6
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 246ab2c6f77e7baf0800000000000000
+      internalID: -380581109027854782
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MainMenu BackGround 5_2
+      rect:
+        serializedVersion: 2
+        x: 351
+        y: 467
+        width: 14
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5077bd5cd602f8360800000000000000
+      internalID: 7173988387267507973
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MainMenu BackGround 5_3
+      rect:
+        serializedVersion: 2
+        x: 379
+        y: 371
+        width: 122
+        height: 109
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d954ec46a811f1a70800000000000000
+      internalID: 8799771482999637405
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MainMenu BackGround 5_4
+      rect:
+        serializedVersion: 2
+        x: 531
+        y: 467
+        width: 14
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 617f15136dd4fdf50800000000000000
+      internalID: 6908325935755425558
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MainMenu BackGround 5_5
+      rect:
+        serializedVersion: 2
+        x: 635
+        y: 471
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff9a79b574eb10a50800000000000000
+      internalID: 6485674152078846463
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MainMenu BackGround 5_6
+      rect:
+        serializedVersion: 2
+        x: 123
+        y: 463
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 583d4629b495931d0800000000000000
+      internalID: -3370564664996605051
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MainMenu BackGround 5_7
+      rect:
+        serializedVersion: 2
+        x: 283
+        y: 459
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f05ee613543b6a30800000000000000
+      internalID: 4209515808179507442
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MainMenu BackGround 5_8
+      rect:
+        serializedVersion: 2
+        x: 315
+        y: 451
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0f83e476267d9c30800000000000000
+      internalID: 4367777121161154317
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MainMenu BackGround 5_9
+      rect:
+        serializedVersion: 2
+        x: 83
+        y: 455
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 61e8bc203152610b0800000000000000
+      internalID: -5758374309965099498
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MainMenu BackGround 5_10
+      rect:
+        serializedVersion: 2
+        x: 215
+        y: 443
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef497f2c63d053dc0800000000000000
+      internalID: -3660004593318259458
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MainMenu BackGround 5_11
+      rect:
+        serializedVersion: 2
+        x: 575
+        y: 447
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 794c06202b0749c60800000000000000
+      internalID: 7824002362495779991
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MainMenu BackGround 5_12
+      rect:
+        serializedVersion: 2
+        x: 691
+        y: 443
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34d1dc9748947e170800000000000000
+      internalID: 8207609679234014531
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MainMenu BackGround 5_13
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 439
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12e22feeeb39cc1e0800000000000000
+      internalID: -2176202071664873951
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MainMenu BackGround 5_14
+      rect:
+        serializedVersion: 2
+        x: 59
+        y: 435
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cddb5727bf8506af0800000000000000
+      internalID: -405226129482990116
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MainMenu BackGround 5_15
+      rect:
+        serializedVersion: 2
+        x: 155
+        y: 439
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e68182c0a46a6d40800000000000000
+      internalID: 5578381730072594146
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MainMenu BackGround 5_16
+      rect:
+        serializedVersion: 2
+        x: 263
+        y: 431
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f497554729f31bfb0800000000000000
+      internalID: -4633852643337995953
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MainMenu BackGround 5_17
+      rect:
+        serializedVersion: 2
+        x: 607
+        y: 427
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6fb8cbba1de48ed30800000000000000
+      internalID: 4460902093346868214
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MainMenu BackGround 5_18
+      rect:
+        serializedVersion: 2
+        x: 347
+        y: 427
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78f493f2a3dca6e40800000000000000
+      internalID: 5650554332273790855
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MainMenu BackGround 5_19
+      rect:
+        serializedVersion: 2
+        x: 551
+        y: 423
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa0a0e70289f0e900800000000000000
+      internalID: 711843077997764778
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MainMenu BackGround 5_20
+      rect:
+        serializedVersion: 2
+        x: 87
+        y: 415
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e97ea8a065418e10800000000000000
+      internalID: 2198114374582696418
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MainMenu BackGround 5_21
+      rect:
+        serializedVersion: 2
+        x: 123
+        y: 407
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0fa35e231d450b920800000000000000
+      internalID: 3003994208934902512
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MainMenu BackGround 5_22
+      rect:
+        serializedVersion: 2
+        x: 63
+        y: 403
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4949bed78e156af0800000000000000
+      internalID: -403883022673688244
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MainMenu BackGround 5_23
+      rect:
+        serializedVersion: 2
+        x: 195
+        y: 399
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2171433ad5c420960800000000000000
+      internalID: 7566694288989624082
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MainMenu BackGround 5_24
+      rect:
+        serializedVersion: 2
+        x: 355
+        y: 395
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd6ed3302fc08ebb0800000000000000
+      internalID: -4906657560444148005
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MainMenu BackGround 5_25
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 387
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed51d9311d8c7d6c0800000000000000
+      internalID: -4118602533904247330
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MainMenu BackGround 5_26
+      rect:
+        serializedVersion: 2
+        x: 199
+        y: 391
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1be50919969432e90800000000000000
+      internalID: -7051711873769513295
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MainMenu BackGround 5_27
+      rect:
+        serializedVersion: 2
+        x: 523
+        y: 391
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1751e2521c09a3260800000000000000
+      internalID: 7078128923593020785
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MainMenu BackGround 5_28
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 27
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3dda44c4436a99970800000000000000
+      internalID: 8762217293574090195
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MainMenu BackGround 5_29
+      rect:
+        serializedVersion: 2
+        x: 191
+        y: 15
+        width: 18
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 48bed01d864bb20b0800000000000000
+      internalID: -5752305736758727804
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MainMenu BackGround 5_30
+      rect:
+        serializedVersion: 2
+        x: 263
+        y: 31
+        width: 18
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c33d26fabd17fd2c0800000000000000
+      internalID: -4404676722190789828
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MainMenu BackGround 5_31
+      rect:
+        serializedVersion: 2
+        x: 351
+        y: 11
+        width: 22
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 366a769c4c7d180c0800000000000000
+      internalID: -4575138506239138205
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MainMenu BackGround 5_32
+      rect:
+        serializedVersion: 2
+        x: 375
+        y: 0
+        width: 166
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f9a6de65f18abf10800000000000000
+      internalID: 2286282651970480633
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MainMenu BackGround 5_33
+      rect:
+        serializedVersion: 2
+        x: 535
+        y: 27
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2aa6098797a543a0800000000000000
+      internalID: -6681750202853447121
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MainMenu BackGround 5_34
+      rect:
+        serializedVersion: 2
+        x: 59
+        y: 11
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb8801a665ca113b0800000000000000
+      internalID: -5543460179169736514
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MainMenu BackGround 5_35
+      rect:
+        serializedVersion: 2
+        x: 119
+        y: 0
+        width: 22
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e615eb0341a7c7b0800000000000000
+      internalID: -5204013535068875036
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MainMenu BackGround 5_36
+      rect:
+        serializedVersion: 2
+        x: 251
+        y: 15
+        width: 18
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31ed155ea4e5ca0d0800000000000000
+      internalID: -3410247142058369517
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MainMenu BackGround 5_37
+      rect:
+        serializedVersion: 2
+        x: 83
+        y: 0
+        width: 14
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b89f0c0180b497b80800000000000000
+      internalID: -8396597532242675317
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MainMenu BackGround 5_38
+      rect:
+        serializedVersion: 2
+        x: 311
+        y: 0
+        width: 18
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c519b21adcc67870800000000000000
+      internalID: 8680350568792266184
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      MainMenu BackGround 5_0: 2957460643312378590
+      MainMenu BackGround 5_1: -380581109027854782
+      MainMenu BackGround 5_10: -3660004593318259458
+      MainMenu BackGround 5_11: 7824002362495779991
+      MainMenu BackGround 5_12: 8207609679234014531
+      MainMenu BackGround 5_13: -2176202071664873951
+      MainMenu BackGround 5_14: -405226129482990116
+      MainMenu BackGround 5_15: 5578381730072594146
+      MainMenu BackGround 5_16: -4633852643337995953
+      MainMenu BackGround 5_17: 4460902093346868214
+      MainMenu BackGround 5_18: 5650554332273790855
+      MainMenu BackGround 5_19: 711843077997764778
+      MainMenu BackGround 5_2: 7173988387267507973
+      MainMenu BackGround 5_20: 2198114374582696418
+      MainMenu BackGround 5_21: 3003994208934902512
+      MainMenu BackGround 5_22: -403883022673688244
+      MainMenu BackGround 5_23: 7566694288989624082
+      MainMenu BackGround 5_24: -4906657560444148005
+      MainMenu BackGround 5_25: -4118602533904247330
+      MainMenu BackGround 5_26: -7051711873769513295
+      MainMenu BackGround 5_27: 7078128923593020785
+      MainMenu BackGround 5_28: 8762217293574090195
+      MainMenu BackGround 5_29: -5752305736758727804
+      MainMenu BackGround 5_3: 8799771482999637405
+      MainMenu BackGround 5_30: -4404676722190789828
+      MainMenu BackGround 5_31: -4575138506239138205
+      MainMenu BackGround 5_32: 2286282651970480633
+      MainMenu BackGround 5_33: -6681750202853447121
+      MainMenu BackGround 5_34: -5543460179169736514
+      MainMenu BackGround 5_35: -5204013535068875036
+      MainMenu BackGround 5_36: -3410247142058369517
+      MainMenu BackGround 5_37: -8396597532242675317
+      MainMenu BackGround 5_38: 8680350568792266184
+      MainMenu BackGround 5_4: 6908325935755425558
+      MainMenu BackGround 5_5: 6485674152078846463
+      MainMenu BackGround 5_6: -3370564664996605051
+      MainMenu BackGround 5_7: 4209515808179507442
+      MainMenu BackGround 5_8: 4367777121161154317
+      MainMenu BackGround 5_9: -5758374309965099498
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

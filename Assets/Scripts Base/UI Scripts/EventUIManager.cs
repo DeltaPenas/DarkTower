@@ -47,9 +47,9 @@ public class EventUIManager : MonoBehaviour
 
     public void AtualizarInformaçõesDoPlayer()
     {
-        textSalasConcluidas.text = $"Completed rooms: {RunManager.Instance.Dados.combatesConcluidos}";
-        textEnergia.text = $"Energy: {RunManager.Instance.Dados.energy}";
-        textMoedas.text = $"Coins: {RunManager.Instance.Dados.coins}";
+        textSalasConcluidas.text = $"{RunManager.Instance.Dados.combatesConcluidos}";
+        textEnergia.text = $"{RunManager.Instance.Dados.energy}";
+        textMoedas.text = $"{RunManager.Instance.Dados.coins}";
     }
 
     public void InstanciarCartasDeEventos()

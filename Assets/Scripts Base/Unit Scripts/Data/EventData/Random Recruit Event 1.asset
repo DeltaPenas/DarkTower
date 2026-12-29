@@ -15,7 +15,7 @@ MonoBehaviour:
   nomeDoEvento: 'Random Unit '
   tipoDeEvento: 0
   "descri\xE7\xE3oDoEvento": Who is coming?
-  icone: {fileID: -4245146045422966859, guid: b81635c736f85fd4c903acab31fb2882, type: 3}
+  icone: {fileID: 21300000, guid: 32b3892e18b10a74088e07cf43ae7a91, type: 3}
   raridade: 2
   custoEnergia: 5
   energiaRecebida: 0

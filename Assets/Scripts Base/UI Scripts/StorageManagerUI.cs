@@ -65,7 +65,7 @@ public class StorageManagerUI : MonoBehaviour
     }
     public void atualizarUI()
     {
-        textMoedas.text = $"Coins: {RunManager.Instance.Dados.coins}";
+        textMoedas.text = $"{RunManager.Instance.Dados.coins}";
     }
 
 

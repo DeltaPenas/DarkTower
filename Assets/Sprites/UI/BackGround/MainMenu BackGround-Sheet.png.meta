@@ -1,0 +1,405 @@
+fileFormatVersion: 2
+guid: ff194adcf2136524ab72175014640de3
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -31042750990120721
+    second: MainMenu BackGround-Sheet_0
+  - first:
+      213: -6938583127296587990
+    second: MainMenu BackGround-Sheet_1
+  - first:
+      213: 6739157999895243008
+    second: MainMenu BackGround-Sheet_2
+  - first:
+      213: 1246602286238317659
+    second: MainMenu BackGround-Sheet_3
+  - first:
+      213: 4599207435375173207
+    second: MainMenu BackGround-Sheet_4
+  - first:
+      213: -1309703356502539755
+    second: MainMenu BackGround-Sheet_5
+  - first:
+      213: -4029822139903730023
+    second: MainMenu BackGround-Sheet_6
+  - first:
+      213: -7104350099281301101
+    second: MainMenu BackGround-Sheet_7
+  - first:
+      213: 4942104639650733474
+    second: MainMenu BackGround-Sheet_8
+  - first:
+      213: 8621028776573041898
+    second: MainMenu BackGround-Sheet_9
+  - first:
+      213: 2484559365473772719
+    second: MainMenu BackGround-Sheet_10
+  - first:
+      213: -2359784621701963449
+    second: MainMenu BackGround-Sheet_11
+  - first:
+      213: 4094725456000282363
+    second: MainMenu BackGround-Sheet_12
+  - first:
+      213: -5504187044461913488
+    second: MainMenu BackGround-Sheet_13
+  - first:
+      213: 452035559130756563
+    second: MainMenu BackGround-Sheet_14
+  - first:
+      213: 6913338749586280892
+    second: MainMenu BackGround-Sheet_15
+  - first:
+      213: -2384793467143020019
+    second: MainMenu BackGround-Sheet_16
+  - first:
+      213: -3116532401389270772
+    second: MainMenu BackGround-Sheet_17
+  - first:
+      213: -8129723308629033270
+    second: MainMenu BackGround-Sheet_18
+  - first:
+      213: 642857657936806845
+    second: MainMenu BackGround-Sheet_19
+  - first:
+      213: -890731310563623104
+    second: MainMenu BackGround-Sheet_20
+  - first:
+      213: -4751775739347331727
+    second: MainMenu BackGround-Sheet_21
+  - first:
+      213: -4512054301754294026
+    second: MainMenu BackGround-Sheet_22
+  - first:
+      213: -2887539629260371714
+    second: MainMenu BackGround-Sheet_23
+  - first:
+      213: -2361448427192876936
+    second: MainMenu BackGround-Sheet_24
+  - first:
+      213: -4088707251774884855
+    second: MainMenu BackGround-Sheet_25
+  - first:
+      213: 6951214411143468452
+    second: MainMenu BackGround-Sheet_26
+  - first:
+      213: -2859511558250692904
+    second: MainMenu BackGround-Sheet_27
+  - first:
+      213: 3474846363343374687
+    second: MainMenu BackGround-Sheet_28
+  - first:
+      213: 3402610000919525449
+    second: MainMenu BackGround-Sheet_29
+  - first:
+      213: 9029691996964321968
+    second: MainMenu BackGround-Sheet_30
+  - first:
+      213: 6728610925311797606
+    second: MainMenu BackGround-Sheet_31
+  - first:
+      213: -2206129957561397635
+    second: MainMenu BackGround-Sheet_32
+  - first:
+      213: -426341859678609181
+    second: MainMenu BackGround-Sheet_33
+  - first:
+      213: 62415380035955779
+    second: MainMenu BackGround-Sheet_34
+  - first:
+      213: 9214788800235988615
+    second: MainMenu BackGround-Sheet_35
+  - first:
+      213: 2809640803967820035
+    second: MainMenu BackGround-Sheet_36
+  - first:
+      213: -2738857699867468942
+    second: MainMenu BackGround-Sheet_37
+  - first:
+      213: 7310676515804068261
+    second: MainMenu BackGround-Sheet_38
+  - first:
+      213: -1485735549641975878
+    second: MainMenu BackGround-Sheet_39
+  - first:
+      213: -7168432054624892990
+    second: MainMenu BackGround-Sheet_40
+  - first:
+      213: 960662589939754084
+    second: MainMenu BackGround-Sheet_41
+  - first:
+      213: -8081931681925189216
+    second: MainMenu BackGround-Sheet_42
+  - first:
+      213: 6494005761691708029
+    second: MainMenu BackGround-Sheet_43
+  - first:
+      213: 7426596653568189730
+    second: MainMenu BackGround-Sheet_44
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: MainMenu BackGround-Sheet_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 720
+        height: 480
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe8026e48c6b19ff0800000000000000
+      internalID: -31042750990120721
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MainMenu BackGround-Sheet_1
+      rect:
+        serializedVersion: 2
+        x: 720
+        y: 0
+        width: 720
+        height: 480
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a27c7fc686335bf90800000000000000
+      internalID: -6938583127296587990
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MainMenu BackGround-Sheet_2
+      rect:
+        serializedVersion: 2
+        x: 1440
+        y: 0
+        width: 720
+        height: 480
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 009ecfcce7c468d50800000000000000
+      internalID: 6739157999895243008
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MainMenu BackGround-Sheet_3
+      rect:
+        serializedVersion: 2
+        x: 2160
+        y: 0
+        width: 720
+        height: 480
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5cbc6fac22dc4110800000000000000
+      internalID: 1246602286238317659
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MainMenu BackGround-Sheet_4
+      rect:
+        serializedVersion: 2
+        x: 2880
+        y: 0
+        width: 720
+        height: 480
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75e5fd97bcaa3df30800000000000000
+      internalID: 4599207435375173207
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MainMenu BackGround-Sheet_5
+      rect:
+        serializedVersion: 2
+        x: 3600
+        y: 0
+        width: 720
+        height: 480
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51287828cbff2dde0800000000000000
+      internalID: -1309703356502539755
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: d80b4f031525b3348b5307b3e2e6d072
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":720.0,"y":480.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":1,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      MainMenu BackGround-Sheet_0: -31042750990120721
+      MainMenu BackGround-Sheet_1: -6938583127296587990
+      MainMenu BackGround-Sheet_2: 6739157999895243008
+      MainMenu BackGround-Sheet_3: 1246602286238317659
+      MainMenu BackGround-Sheet_4: 4599207435375173207
+      MainMenu BackGround-Sheet_5: -1309703356502539755
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
